@@ -133,12 +133,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_real_pas
 <div id="dynsection-1-summary" class="dynsummary">
 </div>
 <div id="dynsection-1-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass__coll__graph.svg" width="472" height="343"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass__coll__graph.svg" width="548" height="343"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:LinkCommit" id="r_LinkCommit"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_real_pass_1_1_link_commit.html">LinkCommit</a></td></tr>
+<tr class="memitem:PassMoveTarget" id="r_PassMoveTarget"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_real_pass_1_1_pass_move_target.html">PassMoveTarget</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <span class="tt">pass mv</span>/<span class="tt">pass cp</span> is handed and what it then does with it.  <a href="struct_real_pass_1_1_pass_move_target.html#details">More...</a><br /></td></tr>
 <tr class="memitem:InsertRecord" id="r_InsertRecord"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_real_pass_1_1_insert_record.html">InsertRecord</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -161,6 +163,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5b057992bb1c2a55d9febbca4535f830"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insert new password.  <br /></td></tr>
 <tr class="memitem:a0fcac7c5005e6d1a0d09373b5476ca9c" id="r_a0fcac7c5005e6d1a0d09373b5476ca9c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0fcac7c5005e6d1a0d09373b5476ca9c">Remove</a> (QString file, bool isDir) override</td></tr>
 <tr class="memdesc:a0fcac7c5005e6d1a0d09373b5476ca9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove an entry or folder with <span class="tt">pass rm</span>.  <br /></td></tr>
+<tr class="memitem:a42e9cac7145a8a360085120311b607cc" id="r_a42e9cac7145a8a360085120311b607cc"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a42e9cac7145a8a360085120311b607cc">entriesInitWouldWiden</a> (const QString &amp;dir, const QList&lt; <a class="el" href="struct_user_info.html">UserInfo</a> &gt; &amp;users) -&gt; QStringList override</td></tr>
+<tr class="memdesc:a42e9cac7145a8a360085120311b607cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entries a <span class="tt">pass <a class="el" href="class_pass.html#aa0971162be08e9090e278b9f0a0aae09" title="Initialize the Pass instance with a settings snapshot.">init</a></span> of <code class="param">dir</code> with <code class="param">users</code> would hand to someone who cannot read them now (an entry copied in from a folder they are not on), less whom the change adds. pass re-encrypts every entry itself, so the caller asks before it runs. None by default; the pass backend tells.  <br /></td></tr>
+<tr class="memitem:a4ee1795c882f58dec609e19fceec490a" id="r_a4ee1795c882f58dec609e19fceec490a"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a4ee1795c882f58dec609e19fceec490a">entriesMoveWouldWiden</a> (const QString &amp;src, const QString &amp;dest) -&gt; QStringList override</td></tr>
+<tr class="memdesc:a4ee1795c882f58dec609e19fceec490a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entries already in the place a <span class="tt">pass mv</span> or <span class="tt">pass cp</span> of <code class="param">src</code> to <code class="param">dest</code> re-encrypts (the whole destination folder) that would gain a reader they do not have. What is moved or copied itself is the user's own and not counted. None by default.  <br /></td></tr>
+<tr class="memitem:a26f90051f7ecf590712f5f3ed357defd" id="r_a26f90051f7ecf590712f5f3ed357defd"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a26f90051f7ecf590712f5f3ed357defd">recipientArgument</a> (const QString &amp;line) const -&gt; QString override</td></tr>
+<tr class="memdesc:a26f90051f7ecf590712f5f3ed357defd"><td class="mdescLeft">&#160;</td><td class="mdescRight">As written: pass hands each line to gpg itself, so the probe must reach what pass will.  <br /></td></tr>
 <tr class="memitem:a12a7e631a5040eee70da06585fe047ba" id="r_a12a7e631a5040eee70da06585fe047ba"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a12a7e631a5040eee70da06585fe047ba">Init</a> (QString path, const QList&lt; <a class="el" href="struct_user_info.html">UserInfo</a> &gt; &amp;users) override</td></tr>
 <tr class="memdesc:a12a7e631a5040eee70da06585fe047ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize password store.  <br /></td></tr>
 <tr class="memitem:acbbb510bd58cdceae53d34985453fc83" id="r_acbbb510bd58cdceae53d34985453fc83"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acbbb510bd58cdceae53d34985453fc83">Move</a> (const QString src, const QString dest, const bool force) override</td></tr>
@@ -178,18 +186,32 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa0971162be08e9090e278b9f0a0aae09 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the <a class="el" href="class_pass.html" title="Abstract base class for password store operations.">Pass</a> instance with a settings snapshot.  <br /></td></tr>
 <tr class="memitem:aa4e8d6d0d817903ae20ddadc3c34657e inherit pub_methods_class_pass" id="r_aa4e8d6d0d817903ae20ddadc3c34657e"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#aa4e8d6d0d817903ae20ddadc3c34657e">insertsPending</a> () const -&gt; int</td></tr>
 <tr class="memdesc:aa4e8d6d0d817903ae20ddadc3c34657e inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many inserts have started queueing but not yet reported.  <br /></td></tr>
+<tr class="memitem:adda16c6e58d52ec20b10badf6c0127ca inherit pub_methods_class_pass" id="r_adda16c6e58d52ec20b10badf6c0127ca"><td class="memItemLeft">virtual auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#adda16c6e58d52ec20b10badf6c0127ca">readersAnEditWouldAdd</a> (const QString &amp;file) -&gt; <a class="el" href="struct_pass_1_1_edit_readers.html">EditReaders</a></td></tr>
+<tr class="memdesc:adda16c6e58d52ec20b10badf6c0127ca inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Who saving over an existing entry would let read it who may not now.  <br /></td></tr>
+<tr class="memitem:ab35165a4e2e904e9059149aa19cae6f8 inherit pub_methods_class_pass" id="r_ab35165a4e2e904e9059149aa19cae6f8"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ab35165a4e2e904e9059149aa19cae6f8">entryReaders</a> (const QString &amp;path) -&gt; QStringList</td></tr>
+<tr class="memdesc:ab35165a4e2e904e9059149aa19cae6f8 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The long key IDs an entry is encrypted to, as gpg lists them without anyone's secret key (ENC_TO).  <br /></td></tr>
+<tr class="memitem:a2506edb149c0e13dd8289ad8466c812c inherit pub_methods_class_pass" id="r_a2506edb149c0e13dd8289ad8466c812c"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a2506edb149c0e13dd8289ad8466c812c">reportedInsert</a> () const -&gt; QString</td></tr>
+<tr class="memdesc:a2506edb149c0e13dd8289ad8466c812c inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entry whose insert is reporting now: set while <a class="el" href="class_pass.html#a14d258f93b689ff92cea0d11b136eb83" title="An Insert() succeeded: the entry is in the store and, with Git in use, committed.">finishedInsert()</a> or <a class="el" href="class_pass.html#a4f8a565d9693da516f7b10e3d7652ae8" title="Emitted when an Insert() fails through a queued command, before the generic processErrorExit(): the p...">insertFailed()</a> goes out, empty otherwise.  <br /></td></tr>
 <tr class="memitem:a35b3cba623a22f41173670ec34ebb67c inherit pub_methods_class_pass" id="r_a35b3cba623a22f41173670ec34ebb67c"><td class="memItemLeft">virtual auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a35b3cba623a22f41173670ec34ebb67c">generatePassword</a> (unsigned int length, const QString &amp;charset) -&gt; QString</td></tr>
 <tr class="memdesc:a35b3cba623a22f41173670ec34ebb67c inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate random password.  <br /></td></tr>
 <tr class="memitem:a0c29f7bd4ca235d00d9dac6a37e14f4f inherit pub_methods_class_pass" id="r_a0c29f7bd4ca235d00d9dac6a37e14f4f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a0c29f7bd4ca235d00d9dac6a37e14f4f">GenerateGPGKeys</a> (QString batch)</td></tr>
 <tr class="memdesc:a0c29f7bd4ca235d00d9dac6a37e14f4f inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate GPG keys using batch script.  <br /></td></tr>
 <tr class="memitem:a6ed6c10b07137f62e127b290ebd428a2 inherit pub_methods_class_pass" id="r_a6ed6c10b07137f62e127b290ebd428a2"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a6ed6c10b07137f62e127b290ebd428a2">listKeys</a> (QStringList keystrings, bool secret=false) -&gt; QList&lt; <a class="el" href="struct_user_info.html">UserInfo</a> &gt;</td></tr>
 <tr class="memdesc:a6ed6c10b07137f62e127b290ebd428a2 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">List GPG keys matching patterns.  <br /></td></tr>
+<tr class="memitem:a251c0062d1fbb7b0d817fc62b9b59202 inherit pub_methods_class_pass" id="r_a251c0062d1fbb7b0d817fc62b9b59202"><td class="memItemLeft">virtual auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a251c0062d1fbb7b0d817fc62b9b59202">encryptionReaches</a> (const QStringList &amp;recipients) -&gt; std::optional&lt; QStringList &gt;</td></tr>
+<tr class="memdesc:a251c0062d1fbb7b0d817fc62b9b59202 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The keys a gpg encryption to <code class="param">recipients</code> reaches: a throwaway encryption outside the store, read back for whom it went to.  <br /></td></tr>
+<tr class="memitem:a8aa9a79a66c5ee38e2f70692ff8f94d4 inherit pub_methods_class_pass" id="r_a8aa9a79a66c5ee38e2f70692ff8f94d4"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a8aa9a79a66c5ee38e2f70692ff8f94d4">keyLinesHeldTwice</a> (const QStringList &amp;lines) -&gt; std::optional&lt; QHash&lt; QString, QStringList &gt; &gt;</td></tr>
+<tr class="memdesc:a8aa9a79a66c5ee38e2f70692ff8f94d4 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The key ID and fingerprint lines of a recipient list that more than one key block holds, with those blocks.  <br /></td></tr>
+<tr class="memitem:a0275a17b1db5eb68be8c3b00168dfeb0 inherit pub_methods_class_pass" id="r_a0275a17b1db5eb68be8c3b00168dfeb0"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a0275a17b1db5eb68be8c3b00168dfeb0">exportPublicKeys</a> (const QString &amp;gpg, const QStringList &amp;keys, QString *out, QString *err) -&gt; int</td></tr>
+<tr class="memdesc:a0275a17b1db5eb68be8c3b00168dfeb0 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">gpg --armor --export</span> of <code class="param">keys</code>, in the store's environment: the keyring <a class="el" href="class_pass.html#a8aa9a79a66c5ee38e2f70692ff8f94d4" title="The key ID and fingerprint lines of a recipient list that more than one key block holds,...">keyLinesHeldTwice()</a> reads.  <br /></td></tr>
 <tr class="memitem:a170c0e1d359eb3f2d7b5f75f60082bd6 inherit pub_methods_class_pass" id="r_a170c0e1d359eb3f2d7b5f75f60082bd6"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a170c0e1d359eb3f2d7b5f75f60082bd6">listKeys</a> (const QString &amp;keystring=&quot;&quot;, bool secret=false) -&gt; QList&lt; <a class="el" href="struct_user_info.html">UserInfo</a> &gt;</td></tr>
 <tr class="memdesc:a170c0e1d359eb3f2d7b5f75f60082bd6 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">List GPG keys.  <br /></td></tr>
 <tr class="memitem:ac679a086b289cdb9245906948ba0458a inherit pub_methods_class_pass" id="r_ac679a086b289cdb9245906948ba0458a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ac679a086b289cdb9245906948ba0458a">updateEnv</a> ()</td></tr>
 <tr class="memdesc:ac679a086b289cdb9245906948ba0458a inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update environment for subprocesses.  <br /></td></tr>
 <tr class="memitem:a849c5089c91fa9599653d9dad6e4c28c inherit pub_methods_class_pass" id="r_a849c5089c91fa9599653d9dad6e4c28c"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a849c5089c91fa9599653d9dad6e4c28c">recipientsForEditing</a> (const QString &amp;dir, const QString &amp;passStore) -&gt; <a class="el" href="struct_pass_1_1_recipients_for_editing.html">RecipientsForEditing</a></td></tr>
 <tr class="memdesc:a849c5089c91fa9599653d9dad6e4c28c inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The recipients a dialog may preselect for editing the list of <code class="param">dir</code>.  <br /></td></tr>
+<tr class="memitem:a2749320ef73a7ee973ad2d38ae4acfd9 inherit pub_methods_class_pass" id="r_a2749320ef73a7ee973ad2d38ae4acfd9"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a2749320ef73a7ee973ad2d38ae4acfd9">initIfUnchanged</a> (const QString &amp;path, const QList&lt; <a class="el" href="struct_user_info.html">UserInfo</a> &gt; &amp;users, const QString &amp;dir, const QString &amp;passStore, const <a class="el" href="struct_pass_1_1_recipients_for_editing.html">RecipientsForEditing</a> &amp;read) -&gt; bool</td></tr>
+<tr class="memdesc:a2749320ef73a7ee973ad2d38ae4acfd9 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_pass.html#aee98d184ed11013a9a9dc08d05fbb1a2" title="Initialize new password store.">Init()</a>, but only while the list of <code class="param">dir</code> still reads as the caller read it with <a class="el" href="class_pass.html#a849c5089c91fa9599653d9dad6e4c28c" title="The recipients a dialog may preselect for editing the list of dir.">recipientsForEditing()</a>.  <br /></td></tr>
 <tr class="memitem:a66d554f693ae3069381483cb229bb193 inherit pub_methods_class_pass" id="r_a66d554f693ae3069381483cb229bb193"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a66d554f693ae3069381483cb229bb193">isIdle</a> () const -&gt; bool</td></tr>
 <tr class="memdesc:a66d554f693ae3069381483cb229bb193 inherit pub_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether no gpg, git or pass of this backend runs or waits.  <br /></td></tr>
 <tr class="memitem:a1b7d6acd239491873c670576d4891fa3 inherit pub_methods_class_pass" id="r_a1b7d6acd239491873c670576d4891fa3"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a1b7d6acd239491873c670576d4891fa3">isPushing</a> () const -&gt; bool</td></tr>
@@ -203,11 +225,19 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a5e54561fccd028576a58b17731907880" id="r_a5e54561fccd028576a58b17731907880"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="#a5e54561fccd028576a58b17731907880">reencryptFailed</a> (const QString &amp;out, const QString &amp;err) -&gt; bool</td></tr>
 <tr class="memdesc:a5e54561fccd028576a58b17731907880"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a <span class="tt">pass <a class="el" href="class_pass.html#aa0971162be08e9090e278b9f0a0aae09" title="Initialize the Pass instance with a settings snapshot.">init</a></span>, <span class="tt">mv</span> or <span class="tt">cp</span> that exited 0 left entries as they were: pass carries on past an entry gpg could not re-encrypt.  <br /></td></tr>
+<tr class="memitem:ae82ad79b6a4d5d87548cc14247d22779" id="r_ae82ad79b6a4d5d87548cc14247d22779"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="#ae82ad79b6a4d5d87548cc14247d22779">reencryptFailed</a> (const QString &amp;out, const QHash&lt; QString, qint64 &gt; &amp;status) -&gt; bool</td></tr>
+<tr class="memdesc:ae82ad79b6a4d5d87548cc14247d22779"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="#a5e54561fccd028576a58b17731907880" title="Whether a pass init, mv or cp that exited 0 left entries as they were: pass carries on past an entry ...">reencryptFailed()</a> on status records already counted, as the <a class="el" href="class_executor.html" title="Runs non-interactive external commands in FIFO order using a single QProcess.">Executor</a> counts them over the whole of stderr (<a class="el" href="class_executor.html#a5e808b31bbf7e8a514004f4fb072a065" title="The gpg status records on the stderr of the command whose finished() or error() is being emitted,...">Executor::lastStatusCounts()</a>): the stderr text it hands on is capped, and a large store's END_ENCRYPTION lines would not all be in it.  <br /></td></tr>
 <tr class="inherit_header pub_static_methods_class_pass"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="class_pass.html">Pass</a></td></tr>
 <tr class="memitem:a57cc7915c4d3f4a795b0ec8ad4056482 inherit pub_static_methods_class_pass" id="r_a57cc7915c4d3f4a795b0ec8ad4056482"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a57cc7915c4d3f4a795b0ec8ad4056482">gpgSupportsEd25519</a> (const QString &amp;gpgExecutable={})</td></tr>
 <tr class="memdesc:a57cc7915c4d3f4a795b0ec8ad4056482 inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if GPG supports Ed25519 encryption.  <br /></td></tr>
 <tr class="memitem:a126c484e0780c5ac98a57007a4daa926 inherit pub_static_methods_class_pass" id="r_a126c484e0780c5ac98a57007a4daa926"><td class="memItemLeft">static QString&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a126c484e0780c5ac98a57007a4daa926">getDefaultKeyTemplate</a> (const QString &amp;gpgExecutable={})</td></tr>
 <tr class="memdesc:a126c484e0780c5ac98a57007a4daa926 inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get default key template for new GPG keys.  <br /></td></tr>
+<tr class="memitem:a6b4e7ca8a30d89e3ba12bf780844082d inherit pub_static_methods_class_pass" id="r_a6b4e7ca8a30d89e3ba12bf780844082d"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a6b4e7ca8a30d89e3ba12bf780844082d">exactRecipientArg</a> (const QString &amp;line) -&gt; QString</td></tr>
+<tr class="memdesc:a6b4e7ca8a30d89e3ba12bf780844082d inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">A bare mail address in gpg's exact form, <span class="tt">&lt;address&gt;</span>; any other line as written.  <br /></td></tr>
+<tr class="memitem:a509ee483ff6aeabd3d6afd0cf22709bb inherit pub_static_methods_class_pass" id="r_a509ee483ff6aeabd3d6afd0cf22709bb"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a509ee483ff6aeabd3d6afd0cf22709bb">keyLinesHeldTwiceIn</a> (const QStringList &amp;lines, const QString &amp;listing) -&gt; QHash&lt; QString, QStringList &gt;</td></tr>
+<tr class="memdesc:a509ee483ff6aeabd3d6afd0cf22709bb inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_pass.html#a8aa9a79a66c5ee38e2f70692ff8f94d4" title="The key ID and fingerprint lines of a recipient list that more than one key block holds,...">keyLinesHeldTwice()</a> on a listing already made.  <br /></td></tr>
+<tr class="memitem:a3058d3741957dc2afd1d763f0a084d49 inherit pub_static_methods_class_pass" id="r_a3058d3741957dc2afd1d763f0a084d49"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a3058d3741957dc2afd1d763f0a084d49">describeKeyLinesHeldTwice</a> (const std::optional&lt; QHash&lt; QString, QStringList &gt; &gt; &amp;held) -&gt; QString</td></tr>
+<tr class="memdesc:a3058d3741957dc2afd1d763f0a084d49 inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">A message naming each line <a class="el" href="class_pass.html#a8aa9a79a66c5ee38e2f70692ff8f94d4" title="The key ID and fingerprint lines of a recipient list that more than one key block holds,...">keyLinesHeldTwice()</a> found and what the user can do about it.  <br /></td></tr>
 <tr class="memitem:ac4f20d4ca8f4069365ce1a74be811be2 inherit pub_static_methods_class_pass" id="r_ac4f20d4ca8f4069365ce1a74be811be2"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ac4f20d4ca8f4069365ce1a74be811be2">pullTimedOut</a> (int timeoutMs) -&gt; QString</td></tr>
 <tr class="memdesc:ac4f20d4ca8f4069365ce1a74be811be2 inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The status-bar text for a blocking pull stopped at its deadline.  <br /></td></tr>
 <tr class="memitem:a5a0b433814c3701da1bdb0b7bd87052a inherit pub_static_methods_class_pass" id="r_a5a0b433814c3701da1bdb0b7bd87052a"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a5a0b433814c3701da1bdb0b7bd87052a">maxOutputArgs</a> () -&gt; QStringList</td></tr>
@@ -218,12 +248,14 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a229cc680077f9ad2cfa0484a8aa20efe inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get .gpg-id file path for a password file.  <br /></td></tr>
 <tr class="memitem:a0f50a74f9ba237e4509b47ad1a6bdf6c inherit pub_static_methods_class_pass" id="r_a0f50a74f9ba237e4509b47ad1a6bdf6c"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a0f50a74f9ba237e4509b47ad1a6bdf6c">skippedGpgId</a> (const QString &amp;forFile, const QString &amp;passStore, QString *recordError=nullptr, <a class="el" href="class_pass.html#a754fdd2e5663b70b6ac8856aa3ae5294">SkippedWalks</a> *walks=nullptr) -&gt; std::optional&lt; QString &gt;</td></tr>
 <tr class="memdesc:a0f50a74f9ba237e4509b47ad1a6bdf6c inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The folder list <a class="el" href="class_pass.html#a229cc680077f9ad2cfa0484a8aa20efe" title="Get .gpg-id file path for a password file.">getGpgIdPath()</a> passed over on its way up to the one it returns, if it passed one over that a signed store must not.  <br /></td></tr>
-<tr class="memitem:a3e5278aaff6a417a29769b6b98c5c881 inherit pub_static_methods_class_pass" id="r_a3e5278aaff6a417a29769b6b98c5c881"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a3e5278aaff6a417a29769b6b98c5c881">linkedGpgId</a> (const QString &amp;forFile, const QString &amp;passStore) -&gt; std::optional&lt; QString &gt;</td></tr>
-<tr class="memdesc:a3e5278aaff6a417a29769b6b98c5c881 inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The link or junction under the name <span class="tt">.gpg-id</span> that <a class="el" href="class_pass.html#a229cc680077f9ad2cfa0484a8aa20efe" title="Get .gpg-id file path for a password file.">getGpgIdPath()</a> skips on its way up from <code class="param">forFile</code>, if it skips one before the list it returns.  <br /></td></tr>
+<tr class="memitem:a8655e3d4568673b5f7fe7d035d8e0d77 inherit pub_static_methods_class_pass" id="r_a8655e3d4568673b5f7fe7d035d8e0d77"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a8655e3d4568673b5f7fe7d035d8e0d77">linkedGpgId</a> (const QString &amp;forFile, const QString &amp;passStore, <a class="el" href="class_pass.html#acd15f7bd7829564d51873c7950e180dc">LinkedWalks</a> *walks=nullptr) -&gt; std::optional&lt; QString &gt;</td></tr>
+<tr class="memdesc:a8655e3d4568673b5f7fe7d035d8e0d77 inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The link or junction under the name <span class="tt">.gpg-id</span> that <a class="el" href="class_pass.html#a229cc680077f9ad2cfa0484a8aa20efe" title="Get .gpg-id file path for a password file.">getGpgIdPath()</a> skips on its way up from <code class="param">forFile</code>, if it skips one before the list it returns.  <br /></td></tr>
 <tr class="memitem:ae97e7a760b71609933dd3fe3a4629703 inherit pub_static_methods_class_pass" id="r_ae97e7a760b71609933dd3fe3a4629703"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ae97e7a760b71609933dd3fe3a4629703">getRecipientList</a> (const QString &amp;for_file, const QString &amp;passStore) -&gt; QStringList</td></tr>
 <tr class="memdesc:ae97e7a760b71609933dd3fe3a4629703 inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get list of recipients for a password file.  <br /></td></tr>
 <tr class="memitem:af96d0b4d081c5e1801e84f568ccb8d0f inherit pub_static_methods_class_pass" id="r_af96d0b4d081c5e1801e84f568ccb8d0f"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#af96d0b4d081c5e1801e84f568ccb8d0f">parseRecipients</a> (const QByteArray &amp;contents, const QString &amp;sourceName) -&gt; QStringList</td></tr>
 <tr class="memdesc:af96d0b4d081c5e1801e84f568ccb8d0f inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parse the contents of a .gpg-id: one recipient per line, <span class="tt">#</span> starts a comment, unusable lines are logged and skipped.  <br /></td></tr>
+<tr class="memitem:a21da5fca64287d0e305b4ad36af154eb inherit pub_static_methods_class_pass" id="r_a21da5fca64287d0e305b4ad36af154eb"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a21da5fca64287d0e305b4ad36af154eb">passReadsDifferently</a> (const QByteArray &amp;contents) -&gt; QString</td></tr>
+<tr class="memdesc:a21da5fca64287d0e305b4ad36af154eb inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Why pass would read a <span class="tt">.gpg-id</span> differently from <a class="el" href="class_pass.html#af96d0b4d081c5e1801e84f568ccb8d0f" title="Parse the contents of a .gpg-id: one recipient per line, # starts a comment, unusable lines are logge...">parseRecipients()</a>, if it would.  <br /></td></tr>
 <tr class="memitem:abaa0009c06b9b53f6c5963763532c7d9 inherit pub_static_methods_class_pass" id="r_abaa0009c06b9b53f6c5963763532c7d9"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#abaa0009c06b9b53f6c5963763532c7d9">loggableArgs</a> (const QStringList &amp;args) -&gt; QStringList</td></tr>
 <tr class="memdesc:abaa0009c06b9b53f6c5963763532c7d9 inherit pub_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The arguments as they may appear in the debug log: the value of <span class="tt">--passphrase</span> and friends, and otpauth URIs, are replaced.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -232,6 +264,10 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:acd99293fa04b5b21721a75f3afe0fe2b" id="r_acd99293fa04b5b21721a75f3afe0fe2b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acd99293fa04b5b21721a75f3afe0fe2b">finished</a> (int id, int exitCode, const QString &amp;out, const QString &amp;err) override</td></tr>
 <tr class="memdesc:acd99293fa04b5b21721a75f3afe0fe2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finish a process; a linked-folder removal commit (GIT_COMMIT, which <a class="el" href="class_real_pass.html" title="Implementation of Pass that wraps the &#39;pass&#39; command-line tool.">RealPass</a> uses for nothing else) is judged by <a class="el" href="#a014fcc263c7f47c2ee0163d84b7a3dd7" title="Judge a queued linked-folder removal commit by what is left staged in the store it ran in: pass git e...">finishLinkCommit()</a>.  <br /></td></tr>
 <tr class="inherit_header pro_methods_class_pass"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="class_pass.html">Pass</a></td></tr>
+<tr class="memitem:a4eacc551780f56bf955370f168ad4f74 inherit pro_methods_class_pass" id="r_a4eacc551780f56bf955370f168ad4f74"><td class="memItemLeft">virtual auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a4eacc551780f56bf955370f168ad4f74">fullKeyListing</a> (QString *listing) -&gt; int</td></tr>
+<tr class="memdesc:a4eacc551780f56bf955370f168ad4f74 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The whole public keyring as <a class="el" href="class_pass.html#a8aa9a79a66c5ee38e2f70692ff8f94d4" title="The key ID and fingerprint lines of a recipient list that more than one key block holds,...">keyLinesHeldTwice()</a> reads it.  <br /></td></tr>
+<tr class="memitem:ae0328106264bd108428993c08b616089 inherit pro_methods_class_pass" id="r_ae0328106264bd108428993c08b616089"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ae0328106264bd108428993c08b616089">refuseKeyLinesHeldTwice</a> (const QStringList &amp;lines) -&gt; bool</td></tr>
+<tr class="memdesc:ae0328106264bd108428993c08b616089 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse, with <a class="el" href="class_pass.html#adbe1f9ea5212ad3dc80b6c5d581f78c9" title="Something went wrong that the user has to be told about in a dialog, such as a refused path or a fail...">critical()</a>, a recipient list with a line that more than one key block holds (<a class="el" href="class_pass.html#a8aa9a79a66c5ee38e2f70692ff8f94d4" title="The key ID and fingerprint lines of a recipient list that more than one key block holds,...">keyLinesHeldTwice()</a>).  <br /></td></tr>
 <tr class="memitem:a0037d3169c1c0fc270270cde4b8d25d2 inherit pro_methods_class_pass" id="r_a0037d3169c1c0fc270270cde4b8d25d2"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a0037d3169c1c0fc270270cde4b8d25d2">storeEnvironment</a> () const -&gt; QProcessEnvironment</td></tr>
 <tr class="memdesc:a0037d3169c1c0fc270270cde4b8d25d2 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The environment <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> runs the store's processes in.  <br /></td></tr>
 <tr class="memitem:ab81d7dbed9e18a9368c2be06876c4630 inherit pro_methods_class_pass" id="r_ab81d7dbed9e18a9368c2be06876c4630"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ab81d7dbed9e18a9368c2be06876c4630">withCurrentGitPin</a> (QProcessEnvironment base) const -&gt; QProcessEnvironment</td></tr>
@@ -248,8 +284,8 @@ Protected Member Functions</h2></td></tr>
 <tr class="memdesc:aa048c50cd2e6fa95033b4c69910e04bb inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether <code class="param">gpgIdFile</code> is a signed list <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts: its signature verifies (<a class="el" href="class_gpg_id_signer.html#aa22ae26377898dfe7fb0c780d451719f" title="Read gpgIdFile and verify it against &lt;file&gt;.sig.">GpgIdSigner::verifyFile()</a>), and it is current and bound to the folder it lies in (<a class="el" href="class_gpg_id_generation.html#a0cd43291d31707b298c9e86226a79387" title="Decide about a verified list: its folder against where it sits, its generation against the remembered...">GpgIdGeneration::accept()</a>), so an older authentic list put back, or one signed for another folder, is refused.  <br /></td></tr>
 <tr class="memitem:a36a6f3e2815272e10ff895edc487d388 inherit pro_methods_class_pass" id="r_a36a6f3e2815272e10ff895edc487d388"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a36a6f3e2815272e10ff895edc487d388">queueShow</a> (const QString &amp;file)</td></tr>
 <tr class="memdesc:a36a6f3e2815272e10ff895edc487d388 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remember what a <a class="el" href="class_pass.html#a6520ffa669cd7934091934b24593d99c" title="Show decrypted password file.">Show()</a> asked for, so its completion can say so.  <br /></td></tr>
-<tr class="memitem:af2bb81415b1f19148f9837de0cd545c7 inherit pro_methods_class_pass" id="r_af2bb81415b1f19148f9837de0cd545c7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#af2bb81415b1f19148f9837de0cd545c7">queueInsert</a> ()</td></tr>
-<tr class="memdesc:af2bb81415b1f19148f9837de0cd545c7 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Count one insert that has started queueing but not yet reported.  <br /></td></tr>
+<tr class="memitem:a2ea20eee7cbe5f1c3291ff0f7561ef3f inherit pro_methods_class_pass" id="r_a2ea20eee7cbe5f1c3291ff0f7561ef3f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a2ea20eee7cbe5f1c3291ff0f7561ef3f">queueInsert</a> (const QString &amp;entry=QString())</td></tr>
+<tr class="memdesc:a2ea20eee7cbe5f1c3291ff0f7561ef3f inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Count one insert that has started queueing but not yet reported.  <br /></td></tr>
 <tr class="memitem:a6cca7cd5646a752c16dac59df6e53581 inherit pro_methods_class_pass" id="r_a6cca7cd5646a752c16dac59df6e53581"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a6cca7cd5646a752c16dac59df6e53581">refuseLinkedPath</a> (const QString &amp;path, <a class="el" href="class_pass.html#aef20faec56cbdf08fa1530f7bb7ba106">LinkScope</a> scope=<a class="el" href="class_pass.html#aef20faec56cbdf08fa1530f7bb7ba106a9dfea5717834feff13a2ac97b9d63b1d">LinkScope::EntryAndParents</a>, <a class="el" href="class_pass.html#a4a2fc7833af61945b684295de61894cd">PathSpelling</a> spelling=<a class="el" href="class_pass.html#a4a2fc7833af61945b684295de61894cda61aa63eb3ac1c3408640463ee5fe8aa3">PathSpelling::Configured</a>) -&gt; bool</td></tr>
 <tr class="memdesc:a6cca7cd5646a752c16dac59df6e53581 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse an operation on something that is, or lies behind, a symbolic link or NTFS junction inside the store.  <br /></td></tr>
 <tr class="memitem:afea04fa657d65846e2772b0b25c96276 inherit pro_methods_class_pass" id="r_afea04fa657d65846e2772b0b25c96276"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#afea04fa657d65846e2772b0b25c96276">refuseFolderOutsideStore</a> (const QString &amp;folder, QString *relative=nullptr) -&gt; bool</td></tr>
@@ -260,6 +296,10 @@ Protected Member Functions</h2></td></tr>
 <tr class="memdesc:a433f0bf99f1a4fdd8e56944ff234eb2b inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The unfinished git operation in progress in the store, if any.  <br /></td></tr>
 <tr class="memitem:a273c43add4c728d419585f642bce24d4 inherit pro_methods_class_pass" id="r_a273c43add4c728d419585f642bce24d4"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a273c43add4c728d419585f642bce24d4">refusePendingPull</a> () -&gt; bool</td></tr>
 <tr class="memdesc:a273c43add4c728d419585f642bce24d4 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse a store change while a Git pull is still queued or running.  <br /></td></tr>
+<tr class="memitem:aa326b1fc7fa60136eac3181a0b983816 inherit pro_methods_class_pass" id="r_aa326b1fc7fa60136eac3181a0b983816"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#aa326b1fc7fa60136eac3181a0b983816">refuseChangedList</a> () -&gt; bool</td></tr>
+<tr class="memdesc:aa326b1fc7fa60136eac3181a0b983816 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse an <a class="el" href="class_pass.html#aee98d184ed11013a9a9dc08d05fbb1a2" title="Initialize new password store.">Init()</a> under <a class="el" href="class_pass.html#a2749320ef73a7ee973ad2d38ae4acfd9" title="Init(), but only while the list of dir still reads as the caller read it with recipientsForEditing().">initIfUnchanged()</a> when the folder's list no longer reads as the caller read it.  <br /></td></tr>
+<tr class="memitem:a876c07a0bb6d00c63f82c4abae0de5e4 inherit pro_methods_class_pass" id="r_a876c07a0bb6d00c63f82c4abae0de5e4"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a876c07a0bb6d00c63f82c4abae0de5e4">refuseBusyForExpectedList</a> () -&gt; bool</td></tr>
+<tr class="memdesc:a876c07a0bb6d00c63f82c4abae0de5e4 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse an <a class="el" href="class_pass.html#aee98d184ed11013a9a9dc08d05fbb1a2" title="Initialize new password store.">Init()</a> under <a class="el" href="class_pass.html#a2749320ef73a7ee973ad2d38ae4acfd9" title="Init(), but only while the list of dir still reads as the caller read it with recipientsForEditing().">initIfUnchanged()</a> while the executor has work queued or running, for a backend whose external tool writes the list only when its process runs.  <br /></td></tr>
 <tr class="memitem:a66f59138ffe856fd421410d9af9ddc62 inherit pro_methods_class_pass" id="r_a66f59138ffe856fd421410d9af9ddc62"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a66f59138ffe856fd421410d9af9ddc62">executeWrapper</a> (<a class="el" href="namespace_enums.html#ac8b64f00258db4fec59578fddbe8ea69">PROCESS</a> id, const QString &amp;app, const QStringList &amp;args, bool readStdout=true, bool readStderr=true)</td></tr>
 <tr class="memdesc:a66f59138ffe856fd421410d9af9ddc62 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Execute external wrapper command.  <br /></td></tr>
 <tr class="memitem:aff660edce34d33f5a2adfa8c130470f0 inherit pro_methods_class_pass" id="r_aff660edce34d33f5a2adfa8c130470f0"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#aff660edce34d33f5a2adfa8c130470f0">generateRandomPassword</a> (const QString &amp;charset, unsigned int length) -&gt; QString</td></tr>
@@ -268,6 +308,8 @@ Protected Member Functions</h2></td></tr>
 <tr class="memdesc:a4f63e4e86c7ffec6df333e466fb38c3b inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate random number in range.  <br /></td></tr>
 <tr class="memitem:ab99111861b84c7efcda725c53946b2ca inherit pro_methods_class_pass" id="r_ab99111861b84c7efcda725c53946b2ca"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ab99111861b84c7efcda725c53946b2ca">setEnvVar</a> (const QString &amp;name, const QString &amp;value)</td></tr>
 <tr class="memdesc:ab99111861b84c7efcda725c53946b2ca inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set or remove an environment variable.  <br /></td></tr>
+<tr class="memitem:a1526999ab49ca03ff5da126bbab21215 inherit pro_methods_class_pass" id="r_a1526999ab49ca03ff5da126bbab21215"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a1526999ab49ca03ff5da126bbab21215">pinStoreGitAttributes</a> ()</td></tr>
+<tr class="memdesc:a1526999ab49ca03ff5da126bbab21215 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pin byte-for-byte Git attributes for the store's encrypted files.  <br /></td></tr>
 <tr class="memitem:a23d30214443a4bc0d0508491872f06c3 inherit pro_methods_class_pass" id="r_a23d30214443a4bc0d0508491872f06c3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a23d30214443a4bc0d0508491872f06c3">executeWrapper</a> (<a class="el" href="namespace_enums.html#ac8b64f00258db4fec59578fddbe8ea69">PROCESS</a> id, const QString &amp;app, const QStringList &amp;args, QString input, bool readStdout, bool readStderr)</td></tr>
 <tr class="memdesc:a23d30214443a4bc0d0508491872f06c3 inherit pro_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Execute wrapper with input.  <br /></td></tr>
 <tr class="memitem:a0a580982bcc672c58aad1289d05c4951 inherit pro_methods_class_pass" id="r_a0a580982bcc672c58aad1289d05c4951"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a0a580982bcc672c58aad1289d05c4951">beforeExecute</a> (<a class="el" href="namespace_enums.html#ac8b64f00258db4fec59578fddbe8ea69">PROCESS</a> id)</td></tr>
@@ -285,14 +327,22 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:ae210a8e9148b9ea58e229e770b88f19b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Execute pass command with arguments.  <br /></td></tr>
 <tr class="memitem:a7dc41cbf604316f975dfb6dc2786a794" id="r_a7dc41cbf604316f975dfb6dc2786a794"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7dc41cbf604316f975dfb6dc2786a794">passMoveOrCopy</a> (<a class="el" href="namespace_enums.html#ac8b64f00258db4fec59578fddbe8ea69">PROCESS</a> id, const QString &amp;subcommand, const QString &amp;src, const QString &amp;dest, bool force)</td></tr>
 <tr class="memdesc:a7dc41cbf604316f975dfb6dc2786a794"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shared implementation of Move and Copy via <span class="tt">pass mv</span>/<span class="tt">pass cp</span>.  <br /></td></tr>
+<tr class="memitem:a31a3137e7df0e1e3929f0c9e30e18662" id="r_a31a3137e7df0e1e3929f0c9e30e18662"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a31a3137e7df0e1e3929f0c9e30e18662">passMoveTarget</a> (const QString &amp;src, const QString &amp;dest) const -&gt; <a class="el" href="struct_real_pass_1_1_pass_move_target.html">PassMoveTarget</a></td></tr>
+<tr class="memdesc:a31a3137e7df0e1e3929f0c9e30e18662"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name <code class="param">src</code> and <code class="param">dest</code> for <span class="tt">pass mv</span>/<span class="tt">pass cp</span>, and work out where pass 1.7.4 then puts the source.  <br /></td></tr>
 <tr class="memitem:a7f4e533ac300c1a6acbecf7c54642719" id="r_a7f4e533ac300c1a6acbecf7c54642719"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a7f4e533ac300c1a6acbecf7c54642719">passName</a> (const QString &amp;path, bool stripGpg) const -&gt; QString</td></tr>
 <tr class="memdesc:a7f4e533ac300c1a6acbecf7c54642719"><td class="mdescLeft">&#160;</td><td class="mdescRight"><code class="param">path</code> as <span class="tt">pass</span> names it: relative to the store, without the <span class="tt">.gpg</span> pass appends itself.  <br /></td></tr>
 <tr class="memitem:ae83239077615fed7e3cd5fccfad9336a" id="r_ae83239077615fed7e3cd5fccfad9336a"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ae83239077615fed7e3cd5fccfad9336a">insertWritten</a> (const QString &amp;err) const -&gt; bool override</td></tr>
 <tr class="memdesc:ae83239077615fed7e3cd5fccfad9336a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the failed <span class="tt">pass insert</span> wrote its entry before its git step failed. pass does not say, so: the entry's bytes differ from what they were when that insert started to run (a new entry appeared, or an existing one was rewritten), and pass did not say that the encryption broke off (gpg can leave a partial file behind then).  <br /></td></tr>
 <tr class="memitem:a9bab556e0fa41d6cd8d5f9564760e629" id="r_a9bab556e0fa41d6cd8d5f9564760e629"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a9bab556e0fa41d6cd8d5f9564760e629">refuseUnverifiedList</a> (const QString &amp;file) -&gt; bool</td></tr>
-<tr class="memdesc:a9bab556e0fa41d6cd8d5f9564760e629"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse to have pass encrypt <code class="param">file</code> when the list it would use is a link (<a class="el" href="#ab61e44281306f4a26cb69cdedab0ff68" title="Refuse to have pass encrypt file when the walk to its list meets a .gpg-id that is a link or junction...">refuseLinkedList()</a>), or, with signing on, not one <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts: its folder's own list was passed over, the signature does not verify, or the list is older than one this device accepted or signed for another folder.  <br /></td></tr>
-<tr class="memitem:ab61e44281306f4a26cb69cdedab0ff68" id="r_ab61e44281306f4a26cb69cdedab0ff68"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ab61e44281306f4a26cb69cdedab0ff68">refuseLinkedList</a> (const QString &amp;file, const QString &amp;within=QString(), const QString &amp;except=QString()) -&gt; bool</td></tr>
-<tr class="memdesc:ab61e44281306f4a26cb69cdedab0ff68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse to have pass encrypt <code class="param">file</code> when the walk to its list meets a <span class="tt">.gpg-id</span> that is a link or junction (<a class="el" href="class_pass.html#a3e5278aaff6a417a29769b6b98c5c881" title="The link or junction under the name .gpg-id that getGpgIdPath() skips on its way up from forFile,...">Pass::linkedGpgId()</a>), with or without a signing key: pass would follow it, while <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> shows the list of a folder above it.  <br /></td></tr>
+<tr class="memdesc:a9bab556e0fa41d6cd8d5f9564760e629"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse to have pass encrypt <code class="param">file</code> when the list it would use is a link (<a class="el" href="#a7b9885bfae05f433323d412890b880a9" title="Refuse to have pass encrypt file when the walk to its list meets a .gpg-id that is a link or junction...">refuseLinkedList()</a>), pass would read it differently from <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> (<a class="el" href="#ae8916f3175e84a15929d9a6c4cca906a" title="Refuse to have pass encrypt file when its nearest .gpg-id holds lines pass reads differently from the...">refuseMisreadList()</a>), or, with signing on, not one <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts: its folder's own list was passed over, the signature does not verify, or the list is older than one this device accepted or signed for another folder.  <br /></td></tr>
+<tr class="memitem:ac529c24c10f386ba45af0896eaebf6f1" id="r_ac529c24c10f386ba45af0896eaebf6f1"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ac529c24c10f386ba45af0896eaebf6f1">listLinesUnder</a> (const QString &amp;dir, const QString &amp;except) -&gt; QStringList</td></tr>
+<tr class="memdesc:ac529c24c10f386ba45af0896eaebf6f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The lines of every folder's own <span class="tt">.gpg-id</span> that pass's walk of <code class="param">dir</code> meets, for <a class="el" href="class_pass.html#a8aa9a79a66c5ee38e2f70692ff8f94d4" title="The key ID and fingerprint lines of a recipient list that more than one key block holds,...">keyLinesHeldTwice()</a>: pass re-encrypts each entry there to its folder's nearest list.  <br /></td></tr>
+<tr class="memitem:a19444a1a8133930a9f32ccf6a5f2629d" id="r_a19444a1a8133930a9f32ccf6a5f2629d"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a19444a1a8133930a9f32ccf6a5f2629d">entryWouldGain</a> (const QString &amp;entry, const QStringList &amp;target, const QStringList &amp;before, QHash&lt; QString, std::optional&lt; QSet&lt; QString &gt; &gt; &gt; &amp;probes) -&gt; bool</td></tr>
+<tr class="memdesc:a19444a1a8133930a9f32ccf6a5f2629d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether pass re-encrypting <code class="param">entry</code> to <code class="param">target</code> would hand it to someone who cannot read it now, less whom the change from <code class="param">before</code> to <code class="param">target</code> adds.  <br /></td></tr>
+<tr class="memitem:a7b9885bfae05f433323d412890b880a9" id="r_a7b9885bfae05f433323d412890b880a9"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a7b9885bfae05f433323d412890b880a9">refuseLinkedList</a> (const QString &amp;file, const QString &amp;within=QString(), const QString &amp;except=QString(), <a class="el" href="class_pass.html#acd15f7bd7829564d51873c7950e180dc">LinkedWalks</a> *walks=nullptr) -&gt; bool</td></tr>
+<tr class="memdesc:a7b9885bfae05f433323d412890b880a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse to have pass encrypt <code class="param">file</code> when the walk to its list meets a <span class="tt">.gpg-id</span> that is a link or junction (<a class="el" href="class_pass.html#a8655e3d4568673b5f7fe7d035d8e0d77" title="The link or junction under the name .gpg-id that getGpgIdPath() skips on its way up from forFile,...">Pass::linkedGpgId()</a>), with or without a signing key: pass would follow it, while <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> shows the list of a folder above it.  <br /></td></tr>
+<tr class="memitem:ae8916f3175e84a15929d9a6c4cca906a" id="r_ae8916f3175e84a15929d9a6c4cca906a"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ae8916f3175e84a15929d9a6c4cca906a">refuseMisreadList</a> (const QString &amp;file, const QString &amp;within, const QString &amp;except, QSet&lt; QString &gt; &amp;checked) -&gt; bool</td></tr>
+<tr class="memdesc:ae8916f3175e84a15929d9a6c4cca906a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse to have pass encrypt <code class="param">file</code> when its nearest <span class="tt">.gpg-id</span> holds lines pass reads differently from the Users dialog (<a class="el" href="class_pass.html#a21da5fca64287d0e305b4ad36af154eb" title="Why pass would read a .gpg-id differently from parseRecipients(), if it would.">Pass::passReadsDifferently()</a>), with or without a signing key: pass would encrypt to recipients the dialog does not show. A list that is there but not a regular file within <a class="el" href="class_util.html#a8ba8f3a6d040fd6ec7f2291431404f6a" title="Most bytes of a .gpg-id QtPass reads.">Util::kMaxGpgIdBytes</a> is refused too; a missing one is left to pass.  <br /></td></tr>
 <tr class="memitem:a23317f24cad6782794cfc83a355af4fa" id="r_a23317f24cad6782794cfc83a355af4fa"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a23317f24cad6782794cfc83a355af4fa">storeGit</a> (const QStringList &amp;args, QString *out) -&gt; bool override</td></tr>
 <tr class="memdesc:a23317f24cad6782794cfc83a355af4fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a git command in the store through <span class="tt">pass git</span>, blocking.  <br /></td></tr>
 <tr class="memitem:aa8c33f08cbdeb7d367d1bb9ca3a1435e" id="r_aa8c33f08cbdeb7d367d1bb9ca3a1435e"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#aa8c33f08cbdeb7d367d1bb9ca3a1435e">repositoryOf</a> (const QString &amp;path) -&gt; QString</td></tr>
@@ -305,12 +355,18 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:a133e32f08f41de37b18f3aefa3953846"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse a <span class="tt">pass <a class="el" href="class_pass.html#aa0971162be08e9090e278b9f0a0aae09" title="Initialize the Pass instance with a settings snapshot.">init</a></span>, <span class="tt">mv</span>, <span class="tt">cp</span> or <span class="tt">insert</span> when <code class="param">paths</code> hold changes git has not recorded, or anything at all is staged in the repository it commits in. pass stages the folder it wrote with <span class="tt">git add</span> and then commits the whole index, so a plaintext export lying in the folder or staged anywhere, or files a failed pull wrote, would be committed and pushed along with the change. Ignored files are left alone, as <span class="tt">git add</span> leaves them. When the changes include untracked files a file manager writes by itself (<span class="tt">.DS_Store</span>, <span class="tt">Thumbs.db</span>), the message says which <span class="tt">.gitignore</span> lines keep them out for good, for the <span class="tt">.gitignore</span> of each repository that reports them (unless a deeper rule there un-ignores them again).  <br /></td></tr>
 <tr class="memitem:a696202ddae3220f4da5f416fdd350d74" id="r_a696202ddae3220f4da5f416fdd350d74"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a696202ddae3220f4da5f416fdd350d74">reportUnrecorded</a> (const QStringList &amp;paths)</td></tr>
 <tr class="memdesc:a696202ddae3220f4da5f416fdd350d74"><td class="mdescLeft">&#160;</td><td class="mdescRight">After a <span class="tt">pass insert</span>, <span class="tt"><a class="el" href="class_pass.html#aa0971162be08e9090e278b9f0a0aae09" title="Initialize the Pass instance with a settings snapshot.">init</a></span>, <span class="tt">mv</span> or <span class="tt">cp</span> that exited 0, say so when git did not record the entries it wrote: pass exits 0 whatever its <span class="tt">git add</span> and commit did (an entry a .gitignore matches, say), and an unrecorded entry is not pushed and a pull may overwrite it.  <br /></td></tr>
+<tr class="memitem:a77e45780bc8ed540ee5d9b4da9567998" id="r_a77e45780bc8ed540ee5d9b4da9567998"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a77e45780bc8ed540ee5d9b4da9567998">refuseLinkInCopiedFolder</a> (const QString &amp;src) -&gt; bool</td></tr>
+<tr class="memdesc:a77e45780bc8ed540ee5d9b4da9567998"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse a <span class="tt">pass cp</span> of the folder <code class="param">src</code> when anything in it is a symbolic link or NTFS junction, or a folder in it holds a name Qt cannot read.  <br /></td></tr>
 <tr class="memitem:a2fd6d533c480d182529f809467a050eb" id="r_a2fd6d533c480d182529f809467a050eb"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a2fd6d533c480d182529f809467a050eb">refuseIgnoredThatMoves</a> (const QString &amp;src, const QString &amp;dest) -&gt; bool</td></tr>
 <tr class="memdesc:a2fd6d533c480d182529f809467a050eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse a <span class="tt">pass mv</span> or <span class="tt">cp</span> of the folder <code class="param">src</code> when a file in it that Git ignores would not be ignored where it lands: a rule naming the old place (<span class="tt">/team/export.csv</span>) does not follow the file, and pass stages the new path whole. Entries and recipient lists are not counted: committing those is what pass is for.  <br /></td></tr>
 <tr class="memitem:a2a8695bd55e77964fea9f1d41b62a7e6" id="r_a2a8695bd55e77964fea9f1d41b62a7e6"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a2a8695bd55e77964fea9f1d41b62a7e6">checkIgnore</a> (const QString &amp;repository, const QStringList &amp;paths, bool verbose, QStringList *fields) -&gt; bool</td></tr>
 <tr class="memdesc:a2a8695bd55e77964fea9f1d41b62a7e6"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">git check-ignore --stdin -z</span> on <code class="param">paths</code> through <span class="tt">pass git</span>.  <br /></td></tr>
+<tr class="memitem:a2d746e1e171b585c6a5c4d2d4c943010" id="r_a2d746e1e171b585c6a5c4d2d4c943010"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a2d746e1e171b585c6a5c4d2d4c943010">refuseSpecialEntry</a> (const QString &amp;entry) -&gt; bool</td></tr>
+<tr class="memdesc:a2d746e1e171b585c6a5c4d2d4c943010"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse, and tell the user, when <code class="param">entry</code> is set: an entry named like a password that is no regular file, which pass would hand to gpg.  <br /></td></tr>
+<tr class="memitem:ad5e65cd9ab22595c77a2dec8e0b8cfb0" id="r_ad5e65cd9ab22595c77a2dec8e0b8cfb0"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ad5e65cd9ab22595c77a2dec8e0b8cfb0">refuseLineBreakName</a> (const QString &amp;path) -&gt; bool</td></tr>
+<tr class="memdesc:ad5e65cd9ab22595c77a2dec8e0b8cfb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuse, and tell the user, when the store-relative name of <code class="param">path</code> holds a line feed or carriage return.  <br /></td></tr>
 <tr class="memitem:af496429ebd2607ddb2c7c1f6c897d3fa" id="r_af496429ebd2607ddb2c7c1f6c897d3fa"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#af496429ebd2607ddb2c7c1f6c897d3fa">refuseUnverifiedTree</a> (const QString &amp;dir, bool onlyListsWithin, const QString &amp;except=QString()) -&gt; bool</td></tr>
-<tr class="memdesc:af496429ebd2607ddb2c7c1f6c897d3fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">For a folder pass is about to re-encrypt in a move or copy: refuse when the signed list of one of its entries (every one pass's walk takes, hidden ones included) is not one <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts where it lies now (as <a class="el" href="#a9bab556e0fa41d6cd8d5f9564760e629" title="Refuse to have pass encrypt file when the list it would use is a link (refuseLinkedList()),...">refuseUnverifiedList()</a>).  <br /></td></tr>
+<tr class="memdesc:af496429ebd2607ddb2c7c1f6c897d3fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">For a folder pass is about to re-encrypt in a move or copy: refuse when an entry pass's walk takes (hidden ones included) is no regular file (<a class="el" href="#a2d746e1e171b585c6a5c4d2d4c943010" title="Refuse, and tell the user, when entry is set: an entry named like a password that is no regular file,...">refuseSpecialEntry()</a>), or when the signed list of one of them is not one <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts where it lies now (as <a class="el" href="#a9bab556e0fa41d6cd8d5f9564760e629" title="Refuse to have pass encrypt file when the list it would use is a link (refuseLinkedList()),...">refuseUnverifiedList()</a>).  <br /></td></tr>
 <tr class="memitem:af4b087c502643f89c605c2c80e172cda" id="r_af4b087c502643f89c605c2c80e172cda"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#af4b087c502643f89c605c2c80e172cda">listSigner</a> () -&gt; <a class="el" href="class_gpg_id_signer.html">GpgIdSigner</a></td></tr>
 <tr class="memdesc:af4b087c502643f89c605c2c80e172cda"><td class="mdescLeft">&#160;</td><td class="mdescRight">The verifier for signed lists, gpg in the store's environment.  <br /></td></tr>
 <tr class="memitem:aa005a98fabdaca8ffbb3c83798263d80" id="r_aa005a98fabdaca8ffbb3c83798263d80"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#aa005a98fabdaca8ffbb3c83798263d80">refuseList</a> (const QString &amp;file, const <a class="el" href="class_gpg_id_signer.html">GpgIdSigner</a> &amp;signer, QSet&lt; QString &gt; &amp;verified, const QString &amp;within=QString(), const QString &amp;except=QString(), <a class="el" href="class_pass.html#a754fdd2e5663b70b6ac8856aa3ae5294">SkippedWalks</a> *walks=nullptr) -&gt; bool</td></tr>
@@ -343,6 +399,7 @@ Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pub_types_class_pass"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Types inherited from <a class="el" href="class_pass.html">Pass</a></td></tr>
 <tr class="memitem:a754fdd2e5663b70b6ac8856aa3ae5294 inherit pub_types_class_pass" id="r_a754fdd2e5663b70b6ac8856aa3ae5294"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a754fdd2e5663b70b6ac8856aa3ae5294">SkippedWalks</a> = QHash&lt;QString, <a class="el" href="struct_pass_1_1_skipped_walk.html">SkippedWalk</a>&gt;</td></tr>
 <tr class="memdesc:a754fdd2e5663b70b6ac8856aa3ae5294 inherit pub_types_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_pass_1_1_skipped_walk.html" title="What skippedGpgId() found on its way up from one folder.">SkippedWalk</a> per absolute folder, for one check of many folders.  <br /></td></tr>
+<tr class="memitem:acd15f7bd7829564d51873c7950e180dc inherit pub_types_class_pass" id="r_acd15f7bd7829564d51873c7950e180dc"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#acd15f7bd7829564d51873c7950e180dc">LinkedWalks</a> = QHash&lt;QString, std::optional&lt;QString&gt;&gt;</td></tr>
 <tr class="inherit_header signals_class_pass"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Signals inherited from <a class="el" href="class_pass.html">Pass</a></td></tr>
 <tr class="memitem:ad0936452d739b37d9a9e46db356792c2 inherit signals_class_pass" id="r_ad0936452d739b37d9a9e46db356792c2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ad0936452d739b37d9a9e46db356792c2">idle</a> ()</td></tr>
 <tr class="memdesc:ad0936452d739b37d9a9e46db356792c2 inherit signals_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nothing of the store's runs or waits any more (<a class="el" href="class_pass.html#a66d554f693ae3069381483cb229bb193" title="Whether no gpg, git or pass of this backend runs or waits.">isIdle()</a>).  <br /></td></tr>
@@ -399,6 +456,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a2e71b5174b4ef25a1e91d8c56177b772 inherit pro_types_class_pass" id="r_a2e71b5174b4ef25a1e91d8c56177b772"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a2e71b5174b4ef25a1e91d8c56177b772">PROCESS</a> = <a class="el" href="namespace_enums.html#ac8b64f00258db4fec59578fddbe8ea69">Enums::PROCESS</a></td></tr>
 <tr class="memdesc:a2e71b5174b4ef25a1e91d8c56177b772 inherit pro_types_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">Alias for <a class="el" href="namespace_enums.html#ac8b64f00258db4fec59578fddbe8ea69" title="Identifies different subprocess operations used in QtPass.">Enums::PROCESS</a> used throughout this class.  <br /></td></tr>
 <tr class="inherit_header pro_static_methods_class_pass"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Protected Member Functions inherited from <a class="el" href="class_pass.html">Pass</a></td></tr>
+<tr class="memitem:a790ec00b0cb9b1be1feffff829cbb507 inherit pro_static_methods_class_pass" id="r_a790ec00b0cb9b1be1feffff829cbb507"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#a790ec00b0cb9b1be1feffff829cbb507">enabledKeyLines</a> (const QList&lt; <a class="el" href="struct_user_info.html">UserInfo</a> &gt; &amp;users) -&gt; QStringList</td></tr>
+<tr class="memdesc:a790ec00b0cb9b1be1feffff829cbb507 inherit pro_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">The enabled users' key IDs, as <a class="el" href="class_pass.html#aee98d184ed11013a9a9dc08d05fbb1a2" title="Initialize new password store.">Init()</a> writes them to <span class="tt">.gpg-id</span>.  <br /></td></tr>
 <tr class="memitem:ab637f5baaa9cba439f61e4936e437e6f inherit pro_static_methods_class_pass" id="r_ab637f5baaa9cba439f61e4936e437e6f"><td class="memItemLeft">static auto&#160;</td><td class="memItemRight"><a class="el" href="class_pass.html#ab637f5baaa9cba439f61e4936e437e6f">withoutStatusLines</a> (const QString &amp;err) -&gt; QString</td></tr>
 <tr class="memdesc:ab637f5baaa9cba439f61e4936e437e6f inherit pro_static_methods_class_pass"><td class="mdescLeft">&#160;</td><td class="mdescRight">gpg's stderr without its machine-readable <span class="tt">[GNUPG:]</span> lines (and without carriage returns), as a person reads it.  <br /></td></tr>
 <tr class="inherit_header pro_attribs_class_pass"><td colspan="2" class="dyn-inherit"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Attributes inherited from <a class="el" href="class_pass.html">Pass</a></td></tr>
@@ -417,7 +476,7 @@ Additional Inherited Members</h2></td></tr>
 </ul>
 <p>This is the primary implementation when 'pass' is available on the system. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00032">32</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00034">34</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a6bfb05f4c53a784e8c3ab12a787c74f6" name="a6bfb05f4c53a784e8c3ab12a787c74f6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6bfb05f4c53a784e8c3ab12a787c74f6">&#9670;&#160;</a></span>RealPass()</h2>
@@ -436,7 +495,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Construct a <a class="el" href="class_real_pass.html" title="Implementation of Pass that wraps the &#39;pass&#39; command-line tool.">RealPass</a> instance. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00039">39</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00046">46</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
 <div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary">
 </div>
@@ -477,7 +536,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Destructor; lets the search workers wind down. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00044">44</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00051">51</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
 <div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary">
 </div>
@@ -515,7 +574,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_pass.html#a109a1abbd06afe20ed85c2fc9b46427c">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00458">458</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00601">601</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 <div id="dynsection-5" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary">
 </div>
@@ -574,12 +633,12 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>false when git could not say. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00648">648</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00978">978</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
 <div id="dynsection-6" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary">
 </div>
 <div id="dynsection-6-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a2a8695bd55e77964fea9f1d41b62a7e6_cgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a2a8695bd55e77964fea9f1d41b62a7e6_cgraph.svg" width="100%" height="471"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div id="dynsection-7" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary">
@@ -634,12 +693,110 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a2e0e5b18743a91c1b2cfe4372a4087c1">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01082">1082</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01436">1436</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
 <div id="dynsection-8" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary">
 </div>
 <div id="dynsection-8-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a18b236aa64e27f35289a7c51a46abb0e_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a42e9cac7145a8a360085120311b607cc" name="a42e9cac7145a8a360085120311b607cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42e9cac7145a8a360085120311b607cc">&#9670;&#160;</a></span>entriesInitWouldWiden()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::entriesInitWouldWiden </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>dir</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QList&lt; <a class="el" href="struct_user_info.html">UserInfo</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>users</em></span>&#160;) -&gt; QStringList</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entries a <span class="tt">pass <a class="el" href="class_pass.html#aa0971162be08e9090e278b9f0a0aae09" title="Initialize the Pass instance with a settings snapshot.">init</a></span> of <code class="param">dir</code> with <code class="param">users</code> would hand to someone who cannot read them now (an entry copied in from a folder they are not on), less whom the change adds. pass re-encrypts every entry itself, so the caller asks before it runs. None by default; the pass backend tells. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dir</td><td>The folder, as <a class="el" href="#a12a7e631a5040eee70da06585fe047ba" title="Initialize password store.">Init()</a> gets it. </td></tr>
+    <tr><td class="paramname">users</td><td>The recipients <a class="el" href="#a12a7e631a5040eee70da06585fe047ba" title="Initialize password store.">Init()</a> would write. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The entries' absolute paths. </dd></dl>
+
+<p>Reimplemented from <a class="el" href="class_pass.html#a625ecc0b88c4cf519aa5b6d2de0d1b57">Pass</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00404">404</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-9" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-9-summary" class="dynsummary">
+</div>
+<div id="dynsection-9-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a42e9cac7145a8a360085120311b607cc_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a4ee1795c882f58dec609e19fceec490a" name="a4ee1795c882f58dec609e19fceec490a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ee1795c882f58dec609e19fceec490a">&#9670;&#160;</a></span>entriesMoveWouldWiden()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::entriesMoveWouldWiden </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>dest</em></span>&#160;) -&gt; QStringList</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entries already in the place a <span class="tt">pass mv</span> or <span class="tt">pass cp</span> of <code class="param">src</code> to <code class="param">dest</code> re-encrypts (the whole destination folder) that would gain a reader they do not have. What is moved or copied itself is the user's own and not counted. None by default. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">src</td><td>The entry or folder moved or copied. </td></tr>
+    <tr><td class="paramname">dest</td><td>Where it goes. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The entries' absolute paths. </dd></dl>
+
+<p>Reimplemented from <a class="el" href="class_pass.html#a70dcf8f85de1496c346690dc127b0a70">Pass</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00439">439</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-10" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-10-summary" class="dynsummary">
+</div>
+<div id="dynsection-10-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a4ee1795c882f58dec609e19fceec490a_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -676,18 +833,83 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The hash; empty when <code class="param">path</code> is no readable regular file. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00779">779</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-9" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-9-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01115">1115</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-11" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-11-summary" class="dynsummary">
 </div>
-<div id="dynsection-9-content" class="dyncontent hidden">
+<div id="dynsection-11-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aab2302e8117d96d1a1bfefb6e0bc099b_cgraph.svg" width="408" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-10" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-10-summary" class="dynsummary">
+<div id="dynsection-12" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-12-summary" class="dynsummary">
 </div>
-<div id="dynsection-10-content" class="dyncontent hidden">
+<div id="dynsection-12-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aab2302e8117d96d1a1bfefb6e0bc099b_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a19444a1a8133930a9f32ccf6a5f2629d" name="a19444a1a8133930a9f32ccf6a5f2629d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19444a1a8133930a9f32ccf6a5f2629d">&#9670;&#160;</a></span>entryWouldGain()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::entryWouldGain </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>entry</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QStringList &amp;</td>          <td class="paramname"><span class="paramname"><em>target</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QStringList &amp;</td>          <td class="paramname"><span class="paramname"><em>before</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QHash&lt; QString, std::optional&lt; QSet&lt; QString &gt; &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>probes</em></span>&#160;) -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether pass re-encrypting <code class="param">entry</code> to <code class="param">target</code> would hand it to someone who cannot read it now, less whom the change from <code class="param">before</code> to <code class="param">target</code> adds. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">entry</td><td>The entry. </td></tr>
+    <tr><td class="paramname">target</td><td>The list pass would encrypt it to. </td></tr>
+    <tr><td class="paramname">before</td><td>The list that applied to it until now. </td></tr>
+    <tr><td class="paramname">probes</td><td>Probes of lists made so far, by their joined lines. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true when it would gain such a reader, or the target list cannot be probed. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00359">359</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-13" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-13-summary" class="dynsummary">
+</div>
+<div id="dynsection-13-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a19444a1a8133930a9f32ccf6a5f2629d_cgraph.svg" width="100%" height="520"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div id="dynsection-14" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-14-summary" class="dynsummary">
+</div>
+<div id="dynsection-14-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a19444a1a8133930a9f32ccf6a5f2629d_icgraph.svg" width="459" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -746,17 +968,17 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01171">1171</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-11" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-11-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01626">1626</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-15" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-15-summary" class="dynsummary">
 </div>
-<div id="dynsection-11-content" class="dyncontent hidden">
+<div id="dynsection-15-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ae210a8e9148b9ea58e229e770b88f19b_cgraph.svg" width="391" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-12" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-12-summary" class="dynsummary">
+<div id="dynsection-16" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-16-summary" class="dynsummary">
 </div>
-<div id="dynsection-12-content" class="dyncontent hidden">
+<div id="dynsection-16-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ae210a8e9148b9ea58e229e770b88f19b_icgraph.svg" width="619" height="455"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -812,11 +1034,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_pass.html#ad51174f24ecdbc14a55e4588a34b8563">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00878">878</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-13" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-13-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01214">1214</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-17" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-17-summary" class="dynsummary">
 </div>
-<div id="dynsection-13-content" class="dyncontent hidden">
+<div id="dynsection-17-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_acd99293fa04b5b21721a75f3afe0fe2b_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -864,17 +1086,17 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01000">1000</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-14" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-14-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01340">1340</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-18" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-18-summary" class="dynsummary">
 </div>
-<div id="dynsection-14-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a014fcc263c7f47c2ee0163d84b7a3dd7_cgraph.svg" width="100%" height="485"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-18-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a014fcc263c7f47c2ee0163d84b7a3dd7_cgraph.svg" width="100%" height="504"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-15" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-15-summary" class="dynsummary">
+<div id="dynsection-19" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-19-summary" class="dynsummary">
 </div>
-<div id="dynsection-15-content" class="dyncontent hidden">
+<div id="dynsection-19-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a014fcc263c7f47c2ee0163d84b7a3dd7_icgraph.svg" width="399" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -907,11 +1129,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a26bec7c69e7c35ccb67f8057db90825e">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00046">46</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-16" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-16-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00053">53</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-20" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-20-summary" class="dynsummary">
 </div>
-<div id="dynsection-16-content" class="dyncontent hidden">
+<div id="dynsection-20-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aacaf85a65fc1398c356dd44370e5e22f_cgraph.svg" width="566" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -944,11 +1166,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a30c3829a890d65d3e4ba90c12b1852e8">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00070">70</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-17" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-17-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00077">77</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-21" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-21-summary" class="dynsummary">
 </div>
-<div id="dynsection-17-content" class="dyncontent hidden">
+<div id="dynsection-21-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ac3206e85bc586214e6cc75186cff65c3_cgraph.svg" width="570" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -987,12 +1209,12 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a87e2fdc79528cc18678d7c489301af83">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00048">48</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-18" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-18-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00055">55</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-22" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-22-summary" class="dynsummary">
 </div>
-<div id="dynsection-18-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ad218ae042cc6d3322ecf10b4b6c45e6d_cgraph.svg" width="100%" height="485"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-22-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ad218ae042cc6d3322ecf10b4b6c45e6d_cgraph.svg" width="100%" height="504"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1024,11 +1246,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a7b5fa97ca6f3795512ac7c10db5c8f09">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00072">72</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-19" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-19-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00079">79</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-23" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-23-summary" class="dynsummary">
 </div>
-<div id="dynsection-19-content" class="dyncontent hidden">
+<div id="dynsection-23-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ae32fd82fe5e57b2c45df05bfe2991b5b_cgraph.svg" width="576" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -1072,12 +1294,12 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a3d45abeffc8d61f58828959e74b26176">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01160">1160</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-20" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-20-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01615">1615</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-24" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-24-summary" class="dynsummary">
 </div>
-<div id="dynsection-20-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_af2aa9ea3311b5a9470392759e20516b3_cgraph.svg" width="100%" height="523"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-24-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_af2aa9ea3311b5a9470392759e20516b3_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1120,11 +1342,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#aee98d184ed11013a9a9dc08d05fbb1a2">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01027">1027</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-21" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-21-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01367">1367</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-25" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-25-summary" class="dynsummary">
 </div>
-<div id="dynsection-21-content" class="dyncontent hidden">
+<div id="dynsection-25-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a12a7e631a5040eee70da06585fe047ba_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -1174,11 +1396,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a86ad2005a6517f9c304a9e156755778c">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00695">695</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-22" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-22-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01025">1025</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-26" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-26-summary" class="dynsummary">
 </div>
-<div id="dynsection-22-content" class="dyncontent hidden">
+<div id="dynsection-26-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a5b057992bb1c2a55d9febbca4535f830_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -1218,12 +1440,65 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_pass.html#a6097de48d30068d8a73f7dc80ff01de0">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00761">761</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-23" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-23-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01097">1097</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-27" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-27-summary" class="dynsummary">
 </div>
-<div id="dynsection-23-content" class="dyncontent hidden">
+<div id="dynsection-27-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ae83239077615fed7e3cd5fccfad9336a_cgraph.svg" width="628" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac529c24c10f386ba45af0896eaebf6f1" name="ac529c24c10f386ba45af0896eaebf6f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac529c24c10f386ba45af0896eaebf6f1">&#9670;&#160;</a></span>listLinesUnder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::listLinesUnder </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>dir</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>except</em></span>&#160;) -&gt; QStringList</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The lines of every folder's own <span class="tt">.gpg-id</span> that pass's walk of <code class="param">dir</code> meets, for <a class="el" href="class_pass.html#a8aa9a79a66c5ee38e2f70692ff8f94d4" title="The key ID and fingerprint lines of a recipient list that more than one key block holds,...">keyLinesHeldTwice()</a>: pass re-encrypts each entry there to its folder's nearest list. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dir</td><td>The folder pass walks. </td></tr>
+    <tr><td class="paramname">except</td><td>A list left out (the one <a class="el" href="#a12a7e631a5040eee70da06585fe047ba" title="Initialize password store.">Init()</a> replaces); empty for none. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Their lines, together. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00339">339</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-28" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-28-summary" class="dynsummary">
+</div>
+<div id="dynsection-28-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ac529c24c10f386ba45af0896eaebf6f1_cgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div id="dynsection-29" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-29-summary" class="dynsummary">
+</div>
+<div id="dynsection-29-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ac529c24c10f386ba45af0896eaebf6f1_icgraph.svg" width="612" height="116"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1254,17 +1529,17 @@ Additional Inherited Members</h2></td></tr>
 <p>The verifier for signed lists, gpg in the store's environment. </p>
 <dl class="section return"><dt>Returns</dt><dd>A <a class="el" href="class_gpg_id_signer.html" title="The detached signature on a store&#39;s .gpg-id: whether the configured signing key is usable,...">GpgIdSigner</a> with the configured signing keys. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00110">110</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-24" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-24-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00120">120</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-30" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-30-summary" class="dynsummary">
 </div>
-<div id="dynsection-24-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_af4b087c502643f89c605c2c80e172cda_cgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-30-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_af4b087c502643f89c605c2c80e172cda_cgraph.svg" width="100%" height="471"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-25" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-25-summary" class="dynsummary">
+<div id="dynsection-31" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-31-summary" class="dynsummary">
 </div>
-<div id="dynsection-25-content" class="dyncontent hidden">
+<div id="dynsection-31-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_af4b087c502643f89c605c2c80e172cda_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -1314,11 +1589,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a386cbd930f4feac9275170912d45b3a3">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01078">1078</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-26" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-26-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01432">1432</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-32" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-32-summary" class="dynsummary">
 </div>
-<div id="dynsection-26-content" class="dyncontent hidden">
+<div id="dynsection-32-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_acbbb510bd58cdceae53d34985453fc83_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -1360,17 +1635,17 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00726">726</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-27" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-27-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01062">1062</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-33" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-33-summary" class="dynsummary">
 </div>
-<div id="dynsection-27-content" class="dyncontent hidden">
+<div id="dynsection-33-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a6d7163b691663d92f31ca20886f9979f_cgraph.svg" width="630" height="143"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-28" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-28-summary" class="dynsummary">
+<div id="dynsection-34" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-34-summary" class="dynsummary">
 </div>
-<div id="dynsection-28-content" class="dyncontent hidden">
+<div id="dynsection-34-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a6d7163b691663d92f31ca20886f9979f_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -1425,23 +1700,76 @@ Additional Inherited Members</h2></td></tr>
     <tr><td class="paramname">subcommand</td><td>The pass subcommand, "mv" or "cp". </td></tr>
     <tr><td class="paramname">src</td><td>Source path. </td></tr>
     <tr><td class="paramname">dest</td><td>Destination path. </td></tr>
-    <tr><td class="paramname">force</td><td>Overwrite an existing destination; without it a file-onto-file request is a no-op (pass would otherwise force). </td></tr>
+    <tr><td class="paramname">force</td><td>Overwrite an existing entry named as <code class="param">dest</code>; without it that is refused (pass would otherwise force). Nothing else that exists where pass would write is overwritten, with or without it. </td></tr>
   </table>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01096">1096</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-29" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-29-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01503">1503</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-35" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-35-summary" class="dynsummary">
 </div>
-<div id="dynsection-29-content" class="dyncontent hidden">
+<div id="dynsection-35-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a7dc41cbf604316f975dfb6dc2786a794_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-30" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-30-summary" class="dynsummary">
+<div id="dynsection-36" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-36-summary" class="dynsummary">
 </div>
-<div id="dynsection-30-content" class="dyncontent hidden">
+<div id="dynsection-36-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a7dc41cbf604316f975dfb6dc2786a794_icgraph.svg" width="384" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a31a3137e7df0e1e3929f0c9e30e18662" name="a31a3137e7df0e1e3929f0c9e30e18662"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31a3137e7df0e1e3929f0c9e30e18662">&#9670;&#160;</a></span>passMoveTarget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::passMoveTarget </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>dest</em></span>&#160;) const -&gt; <a class="el" href="struct_real_pass_1_1_pass_move_target.html">PassMoveTarget</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Name <code class="param">src</code> and <code class="param">dest</code> for <span class="tt">pass mv</span>/<span class="tt">pass cp</span>, and work out where pass 1.7.4 then puts the source. </p>
+<p>pass resolves the names by its own rules: it takes the entry <span class="tt">&lt;name&gt;.gpg</span> over a folder of the same name unless the name ends in a slash, appends <span class="tt">.gpg</span> to the destination unless a folder is moved or the destination is a folder (a link to one included), and mv and cp put the source inside such a folder. The checks run on what this returns, not on the names as the caller spelled them. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">src</td><td>The entry file or folder to move or copy, absolute. </td></tr>
+    <tr><td class="paramname">dest</td><td>Where to, absolute, as the caller spelled it. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The names for pass and the paths it touches. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01474">1474</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-37" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-37-summary" class="dynsummary">
+</div>
+<div id="dynsection-37-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a31a3137e7df0e1e3929f0c9e30e18662_cgraph.svg" width="596" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-38" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-38-summary" class="dynsummary">
+</div>
+<div id="dynsection-38-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a31a3137e7df0e1e3929f0c9e30e18662_icgraph.svg" width="632" height="132"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1483,24 +1811,103 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The store-relative name. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01086">1086</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-31" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-31-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01440">1440</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-39" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-39-summary" class="dynsummary">
 </div>
-<div id="dynsection-31-content" class="dyncontent hidden">
+<div id="dynsection-39-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a7f4e533ac300c1a6acbecf7c54642719_cgraph.svg" width="355" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-32" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-32-summary" class="dynsummary">
+<div id="dynsection-40" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-40-summary" class="dynsummary">
 </div>
-<div id="dynsection-32-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a7f4e533ac300c1a6acbecf7c54642719_icgraph.svg" width="588" height="116"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div id="dynsection-40-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a7f4e533ac300c1a6acbecf7c54642719_icgraph.svg" width="100%" height="454"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
 </div>
+<a id="a26f90051f7ecf590712f5f3ed357defd" name="a26f90051f7ecf590712f5f3ed357defd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26f90051f7ecf590712f5f3ed357defd">&#9670;&#160;</a></span>recipientArgument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::recipientArgument </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>line</em></span></td><td>)</td>
+          <td> const -&gt; QString</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>As written: pass hands each line to gpg itself, so the probe must reach what pass will. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">line</td><td>One recipient line. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><code class="param">line</code>. </dd></dl>
+
+<p>Reimplemented from <a class="el" href="class_pass.html#a153e31b3a9e18ef05c1203dbca93ee77">Pass</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00548">548</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+
+</div>
+</div>
+<a id="ae82ad79b6a4d5d87548cc14247d22779" name="ae82ad79b6a4d5d87548cc14247d22779"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae82ad79b6a4d5d87548cc14247d22779">&#9670;&#160;</a></span>reencryptFailed() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::reencryptFailed </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QHash&lt; QString, qint64 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>status</em></span>&#160;) -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="#a5e54561fccd028576a58b17731907880" title="Whether a pass init, mv or cp that exited 0 left entries as they were: pass carries on past an entry ...">reencryptFailed()</a> on status records already counted, as the <a class="el" href="class_executor.html" title="Runs non-interactive external commands in FIFO order using a single QProcess.">Executor</a> counts them over the whole of stderr (<a class="el" href="class_executor.html#a5e808b31bbf7e8a514004f4fb072a065" title="The gpg status records on the stderr of the command whose finished() or error() is being emitted,...">Executor::lastStatusCounts()</a>): the stderr text it hands on is capped, and a large store's END_ENCRYPTION lines would not all be in it. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">out</td><td>pass's standard output. </td></tr>
+    <tr><td class="paramname">status</td><td>gpg status keyword to the number of its lines. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>As <a class="el" href="#a5e54561fccd028576a58b17731907880" title="Whether a pass init, mv or cp that exited 0 left entries as they were: pass carries on past an entry ...">reencryptFailed()</a>. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01279">1279</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+
+</div>
+</div>
 <a id="a5e54561fccd028576a58b17731907880" name="a5e54561fccd028576a58b17731907880"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5e54561fccd028576a58b17731907880">&#9670;&#160;</a></span>reencryptFailed()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e54561fccd028576a58b17731907880">&#9670;&#160;</a></span>reencryptFailed() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1536,12 +1943,18 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true on a failure; false without any status line, since then the option did not reach gpg and there is nothing to judge by. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00931">931</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-33" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-33-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01272">1272</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-41" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-41-summary" class="dynsummary">
 </div>
-<div id="dynsection-33-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a5e54561fccd028576a58b17731907880_icgraph.svg" width="384" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div id="dynsection-41-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a5e54561fccd028576a58b17731907880_cgraph.svg" width="651" height="195"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-42" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-42-summary" class="dynsummary">
+</div>
+<div id="dynsection-42-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a5e54561fccd028576a58b17731907880_icgraph.svg" width="384" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1583,24 +1996,72 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it was refused (and the user told). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00564">564</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-34" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-34-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00894">894</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-43" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-43-summary" class="dynsummary">
 </div>
-<div id="dynsection-34-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a2fd6d533c480d182529f809467a050eb_cgraph.svg" width="100%" height="522"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-43-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a2fd6d533c480d182529f809467a050eb_cgraph.svg" width="100%" height="561"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-35" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-35-summary" class="dynsummary">
+<div id="dynsection-44" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-44-summary" class="dynsummary">
 </div>
-<div id="dynsection-35-content" class="dyncontent hidden">
+<div id="dynsection-44-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a2fd6d533c480d182529f809467a050eb_icgraph.svg" width="638" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
-<a id="ab61e44281306f4a26cb69cdedab0ff68" name="ab61e44281306f4a26cb69cdedab0ff68"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab61e44281306f4a26cb69cdedab0ff68">&#9670;&#160;</a></span>refuseLinkedList()</h2>
+<a id="ad5e65cd9ab22595c77a2dec8e0b8cfb0" name="ad5e65cd9ab22595c77a2dec8e0b8cfb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5e65cd9ab22595c77a2dec8e0b8cfb0">&#9670;&#160;</a></span>refuseLineBreakName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::refuseLineBreakName </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td> -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Refuse, and tell the user, when the store-relative name of <code class="param">path</code> holds a line feed or carriage return. </p>
+<p>pass finds an entry's folder with <span class="tt">$(dirname -- "$path")</span>, and command substitution drops trailing line feeds: for <span class="tt">Finance&lt;LF&gt;/x</span> pass reads <span class="tt">Finance/.gpg-id</span>, not the list <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> checked. A co-writer can push such a folder beside a real one. Move and copy are not refused: pass finds the folder there without a command substitution, and renaming is how the user gets rid of such a name. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">path</td><td>An entry or folder in the store. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether it was refused. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00322">322</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-45" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-45-summary" class="dynsummary">
+</div>
+<div id="dynsection-45-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ad5e65cd9ab22595c77a2dec8e0b8cfb0_cgraph.svg" width="635" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-46" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-46-summary" class="dynsummary">
+</div>
+<div id="dynsection-46-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ad5e65cd9ab22595c77a2dec8e0b8cfb0_icgraph.svg" width="416" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a7b9885bfae05f433323d412890b880a9" name="a7b9885bfae05f433323d412890b880a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b9885bfae05f433323d412890b880a9">&#9670;&#160;</a></span>refuseLinkedList()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1621,7 +2082,12 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>except</em></span><span class="paramdefsep"> = </span><span class="paramdefval">QString()</span>&#160;) -&gt; bool</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>except</em></span><span class="paramdefsep"> = </span><span class="paramdefval">QString()</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_pass.html#acd15f7bd7829564d51873c7950e180dc">LinkedWalks</a> *</td>          <td class="paramname"><span class="paramname"><em>walks</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;) -&gt; bool</td>
         </tr>
       </table>
   </td>
@@ -1631,29 +2097,78 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Refuse to have pass encrypt <code class="param">file</code> when the walk to its list meets a <span class="tt">.gpg-id</span> that is a link or junction (<a class="el" href="class_pass.html#a3e5278aaff6a417a29769b6b98c5c881" title="The link or junction under the name .gpg-id that getGpgIdPath() skips on its way up from forFile,...">Pass::linkedGpgId()</a>), with or without a signing key: pass would follow it, while <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> shows the list of a folder above it. </p>
+<p>Refuse to have pass encrypt <code class="param">file</code> when the walk to its list meets a <span class="tt">.gpg-id</span> that is a link or junction (<a class="el" href="class_pass.html#a8655e3d4568673b5f7fe7d035d8e0d77" title="The link or junction under the name .gpg-id that getGpgIdPath() skips on its way up from forFile,...">Pass::linkedGpgId()</a>), with or without a signing key: pass would follow it, while <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> shows the list of a folder above it. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">file</td><td>The entry or folder. </td></tr>
     <tr><td class="paramname">within</td><td>When set, only a link under this folder (absolute, cleaned, with a trailing "/") is refused. </td></tr>
     <tr><td class="paramname">except</td><td>A list about to be written (<span class="tt">pass <a class="el" href="class_pass.html#aa0971162be08e9090e278b9f0a0aae09" title="Initialize the Pass instance with a settings snapshot.">init</a></span>'s own), not refused. </td></tr>
+    <tr><td class="paramname">walks</td><td>Passed on to <a class="el" href="class_pass.html#a8655e3d4568673b5f7fe7d035d8e0d77" title="The link or junction under the name .gpg-id that getGpgIdPath() skips on its way up from forFile,...">Pass::linkedGpgId()</a>, for a check of many folders; null for none. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it was refused (and the user told). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00150">150</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-36" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-36-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00163">163</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-47" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-47-summary" class="dynsummary">
 </div>
-<div id="dynsection-36-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ab61e44281306f4a26cb69cdedab0ff68_cgraph.svg" width="388" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div id="dynsection-47-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a7b9885bfae05f433323d412890b880a9_cgraph.svg" width="388" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-37" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-37-summary" class="dynsummary">
+<div id="dynsection-48" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-48-summary" class="dynsummary">
 </div>
-<div id="dynsection-37-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ab61e44281306f4a26cb69cdedab0ff68_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-48-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a7b9885bfae05f433323d412890b880a9_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a77e45780bc8ed540ee5d9b4da9567998" name="a77e45780bc8ed540ee5d9b4da9567998"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77e45780bc8ed540ee5d9b4da9567998">&#9670;&#160;</a></span>refuseLinkInCopiedFolder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::refuseLinkInCopiedFolder </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>src</em></span></td><td>)</td>
+          <td> -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Refuse a <span class="tt">pass cp</span> of the folder <code class="param">src</code> when anything in it is a symbolic link or NTFS junction, or a folder in it holds a name Qt cannot read. </p>
+<p>pass copies with <span class="tt">cp -r</span>. GNU cp copies a link as a link, but BSD and macOS cp follow it with <span class="tt">-r</span>, so what a link pushed into a shared store points to (a file in the user's home) would be copied into the store and committed. Refused on every platform, so the result does not depend on which cp pass finds. Hidden folders are walked too; links are not followed. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">src</td><td>The folder to copy. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether it was refused (and the user told). </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00851">851</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-49" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-49-summary" class="dynsummary">
+</div>
+<div id="dynsection-49-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a77e45780bc8ed540ee5d9b4da9567998_cgraph.svg" width="486" height="247"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-50" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-50-summary" class="dynsummary">
+</div>
+<div id="dynsection-50-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a77e45780bc8ed540ee5d9b4da9567998_icgraph.svg" width="644" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1719,18 +2234,131 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it was refused (and the user told). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00121">121</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-38" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-38-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00134">134</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-51" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-51-summary" class="dynsummary">
 </div>
-<div id="dynsection-38-content" class="dyncontent hidden">
+<div id="dynsection-51-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aa005a98fabdaca8ffbb3c83798263d80_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-39" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-39-summary" class="dynsummary">
+<div id="dynsection-52" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-52-summary" class="dynsummary">
 </div>
-<div id="dynsection-39-content" class="dyncontent hidden">
+<div id="dynsection-52-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aa005a98fabdaca8ffbb3c83798263d80_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ae8916f3175e84a15929d9a6c4cca906a" name="ae8916f3175e84a15929d9a6c4cca906a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8916f3175e84a15929d9a6c4cca906a">&#9670;&#160;</a></span>refuseMisreadList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::refuseMisreadList </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>within</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>except</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QSet&lt; QString &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>checked</em></span>&#160;) -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Refuse to have pass encrypt <code class="param">file</code> when its nearest <span class="tt">.gpg-id</span> holds lines pass reads differently from the Users dialog (<a class="el" href="class_pass.html#a21da5fca64287d0e305b4ad36af154eb" title="Why pass would read a .gpg-id differently from parseRecipients(), if it would.">Pass::passReadsDifferently()</a>), with or without a signing key: pass would encrypt to recipients the dialog does not show. A list that is there but not a regular file within <a class="el" href="class_util.html#a8ba8f3a6d040fd6ec7f2291431404f6a" title="Most bytes of a .gpg-id QtPass reads.">Util::kMaxGpgIdBytes</a> is refused too; a missing one is left to pass. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">file</td><td>The entry or folder. </td></tr>
+    <tr><td class="paramname">within</td><td>When set, only a list under this folder (absolute, cleaned, with a trailing "/") is refused. </td></tr>
+    <tr><td class="paramname">except</td><td>A list about to be written (<span class="tt">pass <a class="el" href="class_pass.html#aa0971162be08e9090e278b9f0a0aae09" title="Initialize the Pass instance with a settings snapshot.">init</a></span>'s own), not refused. </td></tr>
+    <tr><td class="paramname">checked</td><td>Lists already found fine in this walk; the list is added when it is. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether it was refused (and the user told). </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00188">188</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-53" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-53-summary" class="dynsummary">
+</div>
+<div id="dynsection-53-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ae8916f3175e84a15929d9a6c4cca906a_cgraph.svg" width="100%" height="466"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div id="dynsection-54" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-54-summary" class="dynsummary">
+</div>
+<div id="dynsection-54-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ae8916f3175e84a15929d9a6c4cca906a_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a2d746e1e171b585c6a5c4d2d4c943010" name="a2d746e1e171b585c6a5c4d2d4c943010"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d746e1e171b585c6a5c4d2d4c943010">&#9670;&#160;</a></span>refuseSpecialEntry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto RealPass::refuseSpecialEntry </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>entry</em></span></td><td>)</td>
+          <td> -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Refuse, and tell the user, when <code class="param">entry</code> is set: an entry named like a password that is no regular file, which pass would hand to gpg. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">entry</td><td>Its path, or empty when there is none. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether it was refused. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00307">307</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-55" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-55-summary" class="dynsummary">
+</div>
+<div id="dynsection-55-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a2d746e1e171b585c6a5c4d2d4c943010_cgraph.svg" width="371" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-56" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-56-summary" class="dynsummary">
+</div>
+<div id="dynsection-56-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a2d746e1e171b585c6a5c4d2d4c943010_icgraph.svg" width="100%" height="387"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1772,17 +2400,17 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it was refused (and the user told). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00471">471</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-40" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-40-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00758">758</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-57" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-57-summary" class="dynsummary">
 </div>
-<div id="dynsection-40-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a133e32f08f41de37b18f3aefa3953846_cgraph.svg" width="100%" height="522"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-57-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a133e32f08f41de37b18f3aefa3953846_cgraph.svg" width="100%" height="567"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-41" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-41-summary" class="dynsummary">
+<div id="dynsection-58" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-58-summary" class="dynsummary">
 </div>
-<div id="dynsection-41-content" class="dyncontent hidden">
+<div id="dynsection-58-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a133e32f08f41de37b18f3aefa3953846_icgraph.svg" width="635" height="168"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -1811,7 +2439,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Refuse to have pass encrypt <code class="param">file</code> when the list it would use is a link (<a class="el" href="#ab61e44281306f4a26cb69cdedab0ff68" title="Refuse to have pass encrypt file when the walk to its list meets a .gpg-id that is a link or junction...">refuseLinkedList()</a>), or, with signing on, not one <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts: its folder's own list was passed over, the signature does not verify, or the list is older than one this device accepted or signed for another folder. </p>
+<p>Refuse to have pass encrypt <code class="param">file</code> when the list it would use is a link (<a class="el" href="#a7b9885bfae05f433323d412890b880a9" title="Refuse to have pass encrypt file when the walk to its list meets a .gpg-id that is a link or junction...">refuseLinkedList()</a>), pass would read it differently from <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> (<a class="el" href="#ae8916f3175e84a15929d9a6c4cca906a" title="Refuse to have pass encrypt file when its nearest .gpg-id holds lines pass reads differently from the...">refuseMisreadList()</a>), or, with signing on, not one <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts: its folder's own list was passed over, the signature does not verify, or the list is older than one this device accepted or signed for another folder. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">file</td><td>The entry (or the place a move or copy writes to). </td></tr>
@@ -1820,17 +2448,17 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it was refused (and the user told). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00174">174</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-42" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-42-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00233">233</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-59" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-59-summary" class="dynsummary">
 </div>
-<div id="dynsection-42-content" class="dyncontent hidden">
+<div id="dynsection-59-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a9bab556e0fa41d6cd8d5f9564760e629_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-43" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-43-summary" class="dynsummary">
+<div id="dynsection-60" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-60-summary" class="dynsummary">
 </div>
-<div id="dynsection-43-content" class="dyncontent hidden">
+<div id="dynsection-60-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a9bab556e0fa41d6cd8d5f9564760e629_icgraph.svg" width="650" height="116"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -1868,7 +2496,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>For a folder pass is about to re-encrypt in a move or copy: refuse when the signed list of one of its entries (every one pass's walk takes, hidden ones included) is not one <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts where it lies now (as <a class="el" href="#a9bab556e0fa41d6cd8d5f9564760e629" title="Refuse to have pass encrypt file when the list it would use is a link (refuseLinkedList()),...">refuseUnverifiedList()</a>). </p>
+<p>For a folder pass is about to re-encrypt in a move or copy: refuse when an entry pass's walk takes (hidden ones included) is no regular file (<a class="el" href="#a2d746e1e171b585c6a5c4d2d4c943010" title="Refuse, and tell the user, when entry is set: an entry named like a password that is no regular file,...">refuseSpecialEntry()</a>), or when the signed list of one of them is not one <a class="el" href="class_qt_pass.html" title="Application-level glue between the pass backends and whatever shows their results: turns the backends...">QtPass</a> accepts where it lies now (as <a class="el" href="#a9bab556e0fa41d6cd8d5f9564760e629" title="Refuse to have pass encrypt file when the list it would use is a link (refuseLinkedList()),...">refuseUnverifiedList()</a>). </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">dir</td><td>The folder moved or copied, or the existing folder written into. Each of its folders' lists counts, used by an entry yet or not: a copy merges into a folder of the same name, so lists on either side meet the other side's entries. </td></tr>
@@ -1879,17 +2507,17 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Whether it was refused (and the user told). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00221">221</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-44" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-44-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00498">498</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-61" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-61-summary" class="dynsummary">
 </div>
-<div id="dynsection-44-content" class="dyncontent hidden">
+<div id="dynsection-61-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_af496429ebd2607ddb2c7c1f6c897d3fa_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-45" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-45-summary" class="dynsummary">
+<div id="dynsection-62" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-62-summary" class="dynsummary">
 </div>
-<div id="dynsection-45-content" class="dyncontent hidden">
+<div id="dynsection-62-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_af496429ebd2607ddb2c7c1f6c897d3fa_icgraph.svg" width="654" height="116"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -1933,11 +2561,11 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a5aedb6df7aa57385eb19a78cdbd3e764">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00799">799</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-46" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-46-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01135">1135</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-63" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-63-summary" class="dynsummary">
 </div>
-<div id="dynsection-46-content" class="dyncontent hidden">
+<div id="dynsection-63-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a0fcac7c5005e6d1a0d09373b5476ca9c_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -1985,17 +2613,17 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00965">965</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-47" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-47-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l01305">1305</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-64" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-64-summary" class="dynsummary">
 </div>
-<div id="dynsection-47-content" class="dyncontent hidden">
+<div id="dynsection-64-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a0378bfc9a890a1a72037432f59a83aba_cgraph.svg" width="436" height="271"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-48" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-48-summary" class="dynsummary">
+<div id="dynsection-65" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-65-summary" class="dynsummary">
 </div>
-<div id="dynsection-48-content" class="dyncontent hidden">
+<div id="dynsection-65-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a0378bfc9a890a1a72037432f59a83aba_icgraph.svg" width="390" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -2032,17 +2660,17 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00545">545</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-49" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-49-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00832">832</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-66" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-66-summary" class="dynsummary">
 </div>
-<div id="dynsection-49-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a696202ddae3220f4da5f416fdd350d74_cgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-66-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a696202ddae3220f4da5f416fdd350d74_cgraph.svg" width="100%" height="471"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-50" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-50-summary" class="dynsummary">
+<div id="dynsection-67" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-67-summary" class="dynsummary">
 </div>
-<div id="dynsection-50-content" class="dyncontent hidden">
+<div id="dynsection-67-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a696202ddae3220f4da5f416fdd350d74_icgraph.svg" width="399" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -2080,17 +2708,17 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The repository's folder relative to the store, empty for the store's own (or when git cannot say). </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00314">314</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-51" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-51-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00601">601</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-68" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-68-summary" class="dynsummary">
 </div>
-<div id="dynsection-51-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aa8c33f08cbdeb7d367d1bb9ca3a1435e_cgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-68-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aa8c33f08cbdeb7d367d1bb9ca3a1435e_cgraph.svg" width="100%" height="471"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-52" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-52-summary" class="dynsummary">
+<div id="dynsection-69" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-69-summary" class="dynsummary">
 </div>
-<div id="dynsection-52-content" class="dyncontent hidden">
+<div id="dynsection-69-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aa8c33f08cbdeb7d367d1bb9ca3a1435e_icgraph.svg" width="100%" height="465"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2121,17 +2749,17 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Once the last queued init, move or copy has completed, make the push asked for meanwhile (<a class="el" href="#ae32fd82fe5e57b2c45df05bfe2991b5b" title="Push changes to remote.">GitPush()</a>). An automatic one is dropped while a re-encryption in this store is held, and the status line says why; one asked for by hand goes. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00084">84</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-53" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-53-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00091">91</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-70" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-70-summary" class="dynsummary">
 </div>
-<div id="dynsection-53-content" class="dyncontent hidden">
+<div id="dynsection-70-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aaaf6e02c8547397a5b1da80e45cebea2_cgraph.svg" width="646" height="207"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-54" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-54-summary" class="dynsummary">
+<div id="dynsection-71" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-71-summary" class="dynsummary">
 </div>
-<div id="dynsection-54-content" class="dyncontent hidden">
+<div id="dynsection-71-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_aaaf6e02c8547397a5b1da80e45cebea2_icgraph.svg" width="404" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -2170,12 +2798,12 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_pass.html#a6520ffa669cd7934091934b24593d99c">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00101">101</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-55" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-55-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00108">108</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-72" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-72-summary" class="dynsummary">
 </div>
-<div id="dynsection-55-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a63da21db00da709ae5aa8f7a992e16e1_cgraph.svg" width="100%" height="532"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-72-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a63da21db00da709ae5aa8f7a992e16e1_cgraph.svg" width="100%" height="542"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -2217,17 +2845,17 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The entries. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00350">350</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-56" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-56-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00637">637</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-73" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-73-summary" class="dynsummary">
 </div>
-<div id="dynsection-56-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ac0f277d51398a8ae8a296a9d0ba97b0b_cgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-73-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ac0f277d51398a8ae8a296a9d0ba97b0b_cgraph.svg" width="100%" height="471"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-57" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-57-summary" class="dynsummary">
+<div id="dynsection-74" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-74-summary" class="dynsummary">
 </div>
-<div id="dynsection-57-content" class="dyncontent hidden">
+<div id="dynsection-74-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_ac0f277d51398a8ae8a296a9d0ba97b0b_icgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2272,17 +2900,17 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_pass.html#a5cb7bb449be8c12124b3c3be6d94e3a7">Pass</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00286">286</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-58" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-58-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00573">573</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-75" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-75-summary" class="dynsummary">
 </div>
-<div id="dynsection-58-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a23317f24cad6782794cfc83a355af4fa_cgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-75-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a23317f24cad6782794cfc83a355af4fa_cgraph.svg" width="100%" height="471"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-59" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-59-summary" class="dynsummary">
+<div id="dynsection-76" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-76-summary" class="dynsummary">
 </div>
-<div id="dynsection-59-content" class="dyncontent hidden">
+<div id="dynsection-76-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a23317f24cad6782794cfc83a355af4fa_icgraph.svg" width="100%" height="465"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2325,17 +2953,17 @@ Additional Inherited Members</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The status entries, "XY name" each. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00384">384</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
-<div id="dynsection-60" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-60-summary" class="dynsummary">
+<p class="definition">Definition at line <a class="el" href="realpass_8cpp_source.html#l00671">671</a> of file <a class="el" href="realpass_8cpp_source.html">realpass.cpp</a>.</p>
+<div id="dynsection-77" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-77-summary" class="dynsummary">
 </div>
-<div id="dynsection-60-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a1bc6a926665e62752e23f2f46efc2c90_cgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-77-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a1bc6a926665e62752e23f2f46efc2c90_cgraph.svg" width="100%" height="471"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-61" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-61-summary" class="dynsummary">
+<div id="dynsection-78" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-78-summary" class="dynsummary">
 </div>
-<div id="dynsection-61-content" class="dyncontent hidden">
+<div id="dynsection-78-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_real_pass_a1bc6a926665e62752e23f2f46efc2c90_icgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2364,7 +2992,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>One of those pushes was asked for by hand: it goes despite a hold. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00338">338</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00455">455</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>
@@ -2389,7 +3017,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>The store's own search: <span class="tt">pass grep</span> runs <span class="tt">find -L</span>, which follows a link out of the store and decrypts what it finds there. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00035">35</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00037">37</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>
@@ -2415,7 +3043,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>The insert whose completion is being handled. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00326">326</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00443">443</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>
@@ -2438,9 +3066,9 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>The inserts that left the queue and have yet to complete, in the order their completions come: a failed start's error is posted, and the next insert may start before it arrives. </p>
+<p>The inserts that left the queue and have yet to complete, in the order their completions come (a failed start's error is posted, and the executor starts nothing else until it is out). </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00324">324</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00441">441</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>
@@ -2466,7 +3094,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>The entries of the queued inserts, oldest first. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00320">320</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00437">437</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>
@@ -2491,7 +3119,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Queued linked-folder removal commits (as GIT_COMMIT), oldest first; <a class="el" href="#acd99293fa04b5b21721a75f3afe0fe2b" title="Finish a process; a linked-folder removal commit (GIT_COMMIT, which RealPass uses for nothing else) i...">finished()</a> judges each. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00047">47</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00049">49</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>
@@ -2516,7 +3144,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>A push was asked for while an init, move or copy was queued or running: <a class="el" href="#aaaf6e02c8547397a5b1da80e45cebea2" title="Once the last queued init, move or copy has completed, make the push asked for meanwhile (GitPush())....">sendDeferredPush()</a> makes it once they have completed. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00336">336</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00453">453</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>
@@ -2541,7 +3169,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>The scopes of the inits, moves and copies that left the queue and have yet to complete, in completion order; one the executor drops never gets here, so it cannot pair with a later command's completion. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00333">333</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00450">450</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>
@@ -2566,7 +3194,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>What each queued init, move or copy re-encrypts (its folder, or the destination), oldest first, for the push hold. </p>
 
-<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00329">329</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="realpass_8h_source.html#l00446">446</a> of file <a class="el" href="realpass_8h_source.html">realpass.h</a>.</p>
 
 </div>
 </div>

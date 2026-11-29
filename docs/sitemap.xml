@@ -32,6 +32,12 @@
     <loc>https://qtpass.org/docs/deselectabletreeview_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/entryrecord_8cpp_source.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/entryrecord_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/enums_8h_source.html</loc>
   </url>
   <url>
@@ -357,6 +363,12 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/deselectabletreeview_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/entryrecord_8cpp.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/entryrecord_8h.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/enums_8h.html</loc>
@@ -734,6 +746,12 @@
     <loc>https://qtpass.org/docs/class_done_wizard_page-members.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/class_entry_record.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/class_entry_record-members.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/class_executor.html</loc>
   </url>
   <url>
@@ -744,6 +762,12 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/struct_executor_1_1_exec_queue_item-members.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/class_executor_1_1_capped_output.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/class_executor_1_1_capped_output-members.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/struct_executor_1_1_wsl_command.html</loc>
@@ -842,6 +866,18 @@
     <loc>https://qtpass.org/docs/struct_imitate_pass_1_1_written_gpg_id-members.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/struct_imitate_pass_1_1_previous_list.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_imitate_pass_1_1_previous_list-members.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_imitate_pass_1_1_agreed.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_imitate_pass_1_1_agreed-members.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/struct_imitate_pass_1_1_reencrypt_result.html</loc>
   </url>
   <url>
@@ -852,6 +888,12 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/class_import_key_dialog-members.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_import_key_dialog_1_1_block_keys.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_import_key_dialog_1_1_block_keys-members.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/class_keygen_dialog.html</loc>
@@ -920,10 +962,22 @@
     <loc>https://qtpass.org/docs/struct_pass_1_1_skipped_walk-members.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/struct_pass_1_1_edit_readers.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_pass_1_1_edit_readers-members.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/struct_pass_1_1_recipients_for_editing.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/struct_pass_1_1_recipients_for_editing-members.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_pass_1_1_expected_list.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_pass_1_1_expected_list-members.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/class_pass_backend_factory.html</loc>
@@ -1020,6 +1074,12 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/struct_real_pass_1_1_link_commit-members.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_real_pass_1_1_pass_move_target.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/struct_real_pass_1_1_pass_move_target-members.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/struct_real_pass_1_1_insert_record.html</loc>
@@ -1298,6 +1358,9 @@
     <loc>https://qtpass.org/docs/functions_i.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/functions_j.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/functions_k.html</loc>
   </url>
   <url>
@@ -1365,6 +1428,9 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/functions_func_i.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/functions_func_j.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/functions_func_k.html</loc>
@@ -1490,6 +1556,9 @@
     <loc>https://qtpass.org/docs/functions_type.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/functions_type.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/functions_enum.html</loc>
   </url>
   <url>
@@ -1539,6 +1608,9 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/functions_eval.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/functions_rela.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/files.html</loc>
@@ -1581,6 +1653,12 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/globals.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/globals.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/globals_func.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/globals_func.html</loc>

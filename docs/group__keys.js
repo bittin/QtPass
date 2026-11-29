@@ -1,5 +1,6 @@
 var group__keys =
 [
+    [ "entryrecord.h", "entryrecord_8h.html", null ],
     [ "gpgkeystate.h", "gpgkeystate_8h.html", null ],
     [ "gpgkeystate_p.h", "gpgkeystate__p_8h.html", null ],
     [ "GpgIdGeneration", "class_gpg_id_generation.html", [
@@ -41,12 +42,19 @@ var group__keys =
       [ "kMaxGeneration", "class_gpg_id_generation.html#ad1838a8d88e4b98e3f573bf89556a164", null ],
       [ "kStorePrefix", "class_gpg_id_generation.html#ab6b0f551215df432adf31c4ad1e701e9", null ]
     ] ],
+    [ "EntryRecord", "class_entry_record.html", [
+      [ "known", "class_entry_record.html#ad81b59a218ee4ebd34d5f75a0134642a", null ],
+      [ "recordFile", "class_entry_record.html#a120e527a022ca97cf0a6ebf5809d38c2", null ],
+      [ "remember", "class_entry_record.html#ac88570e9d7fca25adb250ac0d897b8a0", null ],
+      [ "seedStore", "class_entry_record.html#a021e9ee77e5aaa8f3d9a70779aa70125", null ]
+    ] ],
     [ "ExportPublicKeyDialog", "class_export_public_key_dialog.html", [
       [ "ExportPublicKeyDialog", "class_export_public_key_dialog.html#a695a1b33857bba491078d1eb813d0dc0", null ],
       [ "~ExportPublicKeyDialog", "class_export_public_key_dialog.html#a92b83ba5e8bba9df2c8834b219c49e26", null ],
       [ "on_copyButton_clicked", "class_export_public_key_dialog.html#ab038db52faf962bed7773029c4abddff", null ],
       [ "on_saveButton_clicked", "class_export_public_key_dialog.html#a0b8bdb10fc086d039f687909bb314b88", null ],
       [ "sanitizeKeyIdForFilename", "class_export_public_key_dialog.html#ab793452fcca2a8c931654ce7a2789008", null ],
+      [ "saveArmoredKey", "class_export_public_key_dialog.html#a26c27a572b01d3196da2cd9aeb417bf6", null ],
       [ "m_copyButtonOriginalText", "class_export_public_key_dialog.html#af6f5a95262f162c3baa9472a5eccba31", null ],
       [ "m_keyId", "class_export_public_key_dialog.html#a5dfa97fcc036ae75f8dcb111a62e9ac8", null ],
       [ "ui", "class_export_public_key_dialog.html#a133622ee9f8f7407e74744f42b031001", null ]
@@ -58,7 +66,10 @@ var group__keys =
       [ "haveSecretKey", "class_gpg_id_signer.html#aefa1594ea06e773745d73b9752d2dda7", null ],
       [ "keys", "class_gpg_id_signer.html#a772cffc3e742e90ae31d253e012494e8", null ],
       [ "keysFromSetting", "class_gpg_id_signer.html#ad3a52326de6aaea36bbb4394576708b6", null ],
+      [ "readOwnFile", "class_gpg_id_signer.html#ad3a4aac2f2738560981e3eb288344620", null ],
       [ "run", "class_gpg_id_signer.html#a291af0865f896e7b0f7c2595de6dc3ea", null ],
+      [ "setStoreRoot", "class_gpg_id_signer.html#a1d248e69d1932396ff09b5499bd3bd59", null ],
+      [ "settingOrExported", "class_gpg_id_signer.html#a45718128b6b878f3ff1d736eeeb49b06", null ],
       [ "sign", "class_gpg_id_signer.html#a2b57de99acd94df386ea1a0e52efbbe7", null ],
       [ "validSigFingerprints", "class_gpg_id_signer.html#a07ad9a63bb51e600fbec248d3028c2f0", null ],
       [ "verify", "class_gpg_id_signer.html#adf8bf20ff4e46bdb5b8b8b7ff8c2d858", null ],
@@ -66,21 +77,31 @@ var group__keys =
       [ "kMaxSignatureBytes", "class_gpg_id_signer.html#aa88d2f58405a056d72bba32958fdd77a", null ],
       [ "m_exec", "class_gpg_id_signer.html#a10d57b933201068f3e3157133fab5112", null ],
       [ "m_gpg", "class_gpg_id_signer.html#abe8786dc6b8604cba9326ddda0abb0b8", null ],
-      [ "m_keys", "class_gpg_id_signer.html#a71d5846abc8be14dcc76600b8ff847db", null ]
+      [ "m_keys", "class_gpg_id_signer.html#a71d5846abc8be14dcc76600b8ff847db", null ],
+      [ "m_storeRoot", "class_gpg_id_signer.html#ac240d00b2ef02842efc31b8e45c98b37", null ]
     ] ],
     [ "ImportKeyDialog", "class_import_key_dialog.html", [
+      [ "BlockKeys", "struct_import_key_dialog_1_1_block_keys.html", [
+        [ "publicKeys", "struct_import_key_dialog_1_1_block_keys.html#a5896c6023a179fae8a96f73b0179af79", null ],
+        [ "secretKeys", "struct_import_key_dialog_1_1_block_keys.html#adbbe0af66db9c5973f2f51c12946bcf7", null ]
+      ] ],
       [ "ImportKeyDialog", "class_import_key_dialog.html#a7a454d3a77debc1cb8d34b8761f5d5a4", null ],
       [ "~ImportKeyDialog", "class_import_key_dialog.html#a3f791b9599a6c0903fb4c244d01c58bb", null ],
+      [ "fitsTheEditor", "class_import_key_dialog.html#a2f1be126d17c6681dafb50f30c1417e8", null ],
       [ "importedKeyId", "class_import_key_dialog.html#a6ed8032e86a5f18fd07e23abcb8c5404", null ],
       [ "importFromString", "class_import_key_dialog.html#af52a70ba1bca574418328a2327c82a94", null ],
+      [ "keysInBlock", "class_import_key_dialog.html#a786183fd29ef3b8263b159a1c39d0743", null ],
       [ "on_fileButton_clicked", "class_import_key_dialog.html#aa4ecc33611d9fe18a2c743986217da7f", null ],
       [ "on_importButton_clicked", "class_import_key_dialog.html#afb6c1192dea0f33eba31420f1f9753cc", null ],
       [ "on_inputTextEdit_textChanged", "class_import_key_dialog.html#afc5360c5b23099d8141a44a12a47c6d4", null ],
       [ "on_pasteButton_clicked", "class_import_key_dialog.html#ad86cbcb4a634566cf4131d158b5652fe", null ],
       [ "parseGpgImportOutput", "class_import_key_dialog.html#a5cac84f9f66c898bcf885abd67aaecec", null ],
+      [ "runGpg", "class_import_key_dialog.html#ac0a9ce64df6fbce97680fd8803da9f18", null ],
       [ "showError", "class_import_key_dialog.html#a651aaa533aeccc853985fe53ce2f5d9a", null ],
       [ "showSuccess", "class_import_key_dialog.html#adef5ec5248765634e31af44dddfa3948", null ],
       [ "kImportTimeoutMs", "class_import_key_dialog.html#ab35cd83c791ca52bc7b050e22fd0a76a", null ],
+      [ "kMaxKeyLine", "class_import_key_dialog.html#afc387f16f06dbdb180bd4a9527099c61", null ],
+      [ "kMaxKeyLines", "class_import_key_dialog.html#a17ff6d7f0affc212660978e8217e18af", null ],
       [ "m_gpgExe", "class_import_key_dialog.html#acdccd08b8f1f2198f8a8a8ba10304830", null ],
       [ "m_importedKeyId", "class_import_key_dialog.html#a7eacdb5d2d478f846bbe54be938e1538", null ],
       [ "m_timeoutMs", "class_import_key_dialog.html#a7d31f02d606027453ef8d109d2a53a73", null ],
@@ -92,6 +113,7 @@ var group__keys =
       [ "applyPassphrase", "class_keygen_dialog.html#a1286e8e44dcb894081e3e41c9cea21d1", null ],
       [ "done", "class_keygen_dialog.html#a805475e990ca590a79cb795072400a5a", null ],
       [ "generationFailed", "class_keygen_dialog.html#a7bb268b96119127b0051d1adffe42630", null ],
+      [ "hasBatchBreak", "class_keygen_dialog.html#a366f3fe8a9b24f0359b3df12e0a93244", null ],
       [ "isBatchPassphrase", "class_keygen_dialog.html#a085a87e910e15156b8cc113af5cd5d82", null ],
       [ "isBatchValue", "class_keygen_dialog.html#afcdfc182f4c3dad57c74e7604131ec83", null ],
       [ "on_email_textChanged", "class_keygen_dialog.html#aa28f8db828f60edd4195bcc9f9e8cb6e", null ],
@@ -121,6 +143,8 @@ var group__keys =
       [ "have_secret", "struct_user_info.html#a0779dd42b6e6810c191b08b788ebaf99", null ],
       [ "key_id", "struct_user_info.html#a7ea1df76d75ada608ce5a641bd53f7e6", null ],
       [ "name", "struct_user_info.html#acf06e7727153cca2cd8b4a912517a2bb", null ],
+      [ "subkeys", "struct_user_info.html#a77c6983769010c5c9ad8967f75e14187", null ],
+      [ "uids", "struct_user_info.html#a35d486c5ff04dfaa13556ab1f9ce73c8", null ],
       [ "validity", "struct_user_info.html#af09fb1cdf748f23cb6a74fa7e2972766", null ]
     ] ],
     [ "UsersDialog", "class_users_dialog.html", [
@@ -139,6 +163,7 @@ var group__keys =
       [ "isUserExpired", "class_users_dialog.html#a248e650a6f68a40a4bd7ea10b5686106", null ],
       [ "itemChange", "class_users_dialog.html#a0a9df57e10de95c375523902b4bbdc5b", null ],
       [ "keyPressEvent", "class_users_dialog.html#a2b8e6e8605111e43bab64328add16ddb", null ],
+      [ "listChangedSinceRead", "class_users_dialog.html#a776e02e4e7cb49add8d32654595d2c29", null ],
       [ "loadGpgKeys", "class_users_dialog.html#aeeb98a4267c9aaa8c8087d4fb3774565", null ],
       [ "loadRecipients", "class_users_dialog.html#aa1508b1fe6dc8fba34257d72a1633a4b", null ],
       [ "markSecretKeys", "class_users_dialog.html#aae28ed1da1149c4e1d1685a6e4c9d3a2", null ],
@@ -150,7 +175,7 @@ var group__keys =
       [ "restoreDialogState", "class_users_dialog.html#a72f07ae1b408688108f0855624c789d2", null ],
       [ "selectedUsers", "class_users_dialog.html#a106ab7fe0698daa57d92a2a6f1a337c7", null ],
       [ "selectImportedKey", "class_users_dialog.html#a9a4174d9ae0e84c8742e24f1092a63b9", null ],
-      [ "selectRecipients", "class_users_dialog.html#a9e4c29d22b7b8335eed934a5a55240ee", null ],
+      [ "selectRecipients", "class_users_dialog.html#a3c3a5d0fdc783f2ad1b52f59a4903d31", null ],
       [ "setInitOnAccept", "class_users_dialog.html#ab30de74144c09f81f4d3324207e911cd", null ],
       [ "showNestedLists", "class_users_dialog.html#a9a6a4c61df81a43cf26fc0bfccedae01", null ],
       [ "showRecipientWarning", "class_users_dialog.html#a3af163e9ad85e7f272460ba74c6fccc4", null ],
@@ -163,9 +188,13 @@ var group__keys =
       [ "m_gpgExe", "class_users_dialog.html#aa9efcd78d2b82147dd8667ced397353a", null ],
       [ "m_initOnAccept", "class_users_dialog.html#a09489f1a683129c5dad8386ae9155bd6", null ],
       [ "m_lastFilter", "class_users_dialog.html#a50a8ee7a2dbd27672249f0c8d109beb8", null ],
+      [ "m_listRead", "class_users_dialog.html#a5dab072f562c9a18ad7c68a25a552e78", null ],
+      [ "m_notLookedUp", "class_users_dialog.html#ab523762c16cb41558ef59ee40745a210", null ],
       [ "m_pass", "class_users_dialog.html#af37c4ba124940166decd520d1b1e3428", null ],
       [ "m_passStore", "class_users_dialog.html#a63e446d81e383b7ee8b21cb4ab5a8c8b", null ],
       [ "m_preselect", "class_users_dialog.html#aaf2a368116ead1381e833f52f4bb7cf5", null ],
+      [ "m_readRecipients", "class_users_dialog.html#a90c5f479650fd927e77af9cc11e3129d", null ],
+      [ "m_readState", "class_users_dialog.html#a34b725321c8c6e2e1af3945d2a19d368", null ],
       [ "m_userList", "class_users_dialog.html#a50e207112771a8c69d73a326f8efb0e2", null ],
       [ "ui", "class_users_dialog.html#ae86b7e4f8a990b980dfcc4f394722069", null ]
     ] ]

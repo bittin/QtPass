@@ -46,7 +46,8 @@ var NAVTREE =
         [ "Variables", "functions_vars.html", "functions_vars" ],
         [ "Typedefs", "functions_type.html", null ],
         [ "Enumerations", "functions_enum.html", null ],
-        [ "Enumerator", "functions_eval.html", null ]
+        [ "Enumerator", "functions_eval.html", null ],
+        [ "Related Symbols", "functions_rela.html", null ]
       ] ]
     ] ],
     [ "Files", "files.html", [
@@ -65,13 +66,14 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"class_gpg_id_generation.html#aa4ec78f9896b8cbb9ea3f82151e9e8b9a390ae4f038021219bbd1af349d76b737",
-"class_main_window.html#a6f69e343da300160c4ab4b2ad6618490",
-"class_password_dialog.html#a3acaf78f140cb84e22fcdb74b34c94c6",
-"class_real_pass.html#af2aa9ea3311b5a9470392759e20516b3",
-"class_users_dialog.html#adb673bcebad1749f22183ce146b846cd",
-"namespace_enums.html#a9c199ed74f3f57c2947f79c6ddce0cd4a31db8f69c6cbc253e7b3a7d90a48caef",
-"struct_grep_search_controller_1_1_finish_outcome.html"
+"class_first_run_wizard.html#a14958ddb0cfbdc353e4ca77c9418f92ca60ce1c6692a23daad6b62bcac3f63e47",
+"class_main_window.html#a083c74efb3eabf7f2ccd7fa691bf8841",
+"class_pass.html#a6a9aa8dc4ff288ce256351b671533a84",
+"class_qt_pass.html#ae856718a4e0fdd5f200a655b291e5f04",
+"class_store_wizard_page.html#a8089e9bf2ad6987d309fcccfde5b2eff",
+"functions_func_u.html",
+"secretlineedit_8h.html",
+"struct_store_drag_item.html#a6f0117fb57988969a4954b64c60e11d4a88183b946cc5f0e8c96b2e66e1c74a7e"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

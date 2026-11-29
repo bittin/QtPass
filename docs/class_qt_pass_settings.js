@@ -3,6 +3,7 @@ var class_qt_pass_settings =
     [ "QtPassSettings", "class_qt_pass_settings.html#a8a41d974bdb898a9240be1342d134941", null ],
     [ "QtPassSettings", "class_qt_pass_settings.html#ad7bcd850d6cb2b8046e2d8deb4822639", null ],
     [ "QtPassSettings", "class_qt_pass_settings.html#adceeba713360a20aa915923caedb9806", null ],
+    [ "activeProfileFlag", "class_qt_pass_settings.html#aaa2d6c333e3d1bbb0e68531a40df67db", null ],
     [ "backendsIdle", "class_qt_pass_settings.html#afeb532f63d4dfa060f2ca012de89b5d9", null ],
     [ "getAutoclearSeconds", "class_qt_pass_settings.html#aead53a3d50a85e281db276edf586ffc8", null ],
     [ "getDialogGeometry", "class_qt_pass_settings.html#ad15e182609e00a394ec9acdd4d1a19f5", null ],
@@ -27,6 +28,7 @@ var class_qt_pass_settings =
     [ "isUseGrepSearch", "class_qt_pass_settings.html#a7a2c59796bc7da1e79ee9124a3ea29f4", null ],
     [ "isUseOtp", "class_qt_pass_settings.html#a4f2809fcff961ee1beecaa16951a6e4e", null ],
     [ "load", "class_qt_pass_settings.html#a7028a40e120bf6fc152ad1eb8e476667", null ],
+    [ "loadEffective", "class_qt_pass_settings.html#afcd37ef7fbe678c9d812619e1dfa68ea", null ],
     [ "save", "class_qt_pass_settings.html#ad96b519b92030b127420b2785b2e6bf1", null ],
     [ "setDialogGeometry", "class_qt_pass_settings.html#ac1f692aef9f02af744bcce281ba627fe", null ],
     [ "setGeometry", "class_qt_pass_settings.html#aef634f4b530941fbb41f0f1073f5f1f4", null ],
@@ -36,6 +38,7 @@ var class_qt_pass_settings =
     [ "setSavestate", "class_qt_pass_settings.html#abd5068c7125fcc7d9eb238aea028fd95", null ],
     [ "setUsePass", "class_qt_pass_settings.html#aa7f0ddeedf7401d3fc718ab976938ca2", null ],
     [ "setVersion", "class_qt_pass_settings.html#a8cd81cd735281c71eab54091bde73081", null ],
+    [ "takeProfileOfStore", "class_qt_pass_settings.html#ad1c947f8dae712c882de341ba56ec0b0", null ],
     [ "initialized", "class_qt_pass_settings.html#a182a8c7e9d3fc5738da9c9c67ea7a743", null ],
     [ "m_instance", "class_qt_pass_settings.html#adee7d69291b6dea108ddc7b5e0399103", null ]
 ];
