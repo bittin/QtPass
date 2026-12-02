@@ -300,6 +300,7 @@ var group__backend =
       [ "GitPull_b", "class_pass.html#a87e2fdc79528cc18678d7c489301af83", null ],
       [ "GitPush", "class_pass.html#a7b5fa97ca6f3795512ac7c10db5c8f09", null ],
       [ "GitPushAutomatic", "class_pass.html#a45818547e0b844bd6f111a67b3e9b249", null ],
+      [ "gpgIdVerdictIn", "class_pass.html#a4fd58bb9b18c50cb6b92a6683bde18e2", null ],
       [ "gpgSupportsEd25519", "class_pass.html#a57cc7915c4d3f4a795b0ec8ad4056482", null ],
       [ "Grep", "class_pass.html#a3d45abeffc8d61f58828959e74b26176", null ],
       [ "handleProcessError", "class_pass.html#a23d86a80c0e1772771f097062dc0ab7c", null ],
@@ -449,6 +450,7 @@ var group__backend =
       [ "refuseUnverifiedList", "class_real_pass.html#a9bab556e0fa41d6cd8d5f9564760e629", null ],
       [ "refuseUnverifiedTree", "class_real_pass.html#af496429ebd2607ddb2c7c1f6c897d3fa", null ],
       [ "Remove", "class_real_pass.html#a0fcac7c5005e6d1a0d09373b5476ca9c", null ],
+      [ "removeLinkedFolder", "class_real_pass.html#ac9826dbef96685d896e49f71e78a4e49", null ],
       [ "reportReencryptFailure", "class_real_pass.html#a0378bfc9a890a1a72037432f59a83aba", null ],
       [ "reportUnrecorded", "class_real_pass.html#a696202ddae3220f4da5f416fdd350d74", null ],
       [ "repositoryOf", "class_real_pass.html#aa8c33f08cbdeb7d367d1bb9ca3a1435e", null ],
@@ -487,6 +489,7 @@ var group__backend =
       [ "~RnpCrypto", "class_rnp_crypto.html#a83c893c7557cd64c31902561c1dee980", null ],
       [ "decrypt", "class_rnp_crypto.html#a9a472ef22897f9d80c62ddb62a342696", null ],
       [ "encrypt", "class_rnp_crypto.html#ac87baaf06247c5f80e3f32a36c44c60b", null ],
+      [ "everySecretIsProtected", "class_rnp_crypto.html#afdceaceeece4d4929fbd62debe429998", null ],
       [ "importKeys", "class_rnp_crypto.html#a4c706b9a5c20ce2c1eb8c666c8af1bcd", null ],
       [ "isValid", "class_rnp_crypto.html#abcf881c3df59955359ec12f5cb794f1c", null ],
       [ "listKeys", "class_rnp_crypto.html#abb1ff64a36e7589409a89d853785e072", null ],
@@ -504,7 +507,7 @@ var group__backend =
       [ "m_passphrase", "class_rnp_crypto.html#ad475a4fc09c8491055d81f980ce8e271", null ]
     ] ],
     [ "SimpleTransaction", "class_simple_transaction.html", [
-      [ "SimpleTransaction", "class_simple_transaction.html#addd388511742931041e60cf7a2604fb5", null ],
+      [ "SimpleTransaction", "class_simple_transaction.html#affe04ca06a4781f99a8b00fc2dbe642e", null ],
       [ "transactionAdd", "class_simple_transaction.html#a09853d5e4cf4b047fa185705487e67f9", null ],
       [ "transactionEnd", "class_simple_transaction.html#a645199551e3d56f002a92ca800b1b00f", null ],
       [ "transactionIsOver", "class_simple_transaction.html#a342b1b5c98d1a38143680619f0566ff1", null ],

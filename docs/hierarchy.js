@@ -93,7 +93,8 @@ var hierarchy =
       [ "DeselectableTreeView", "class_deselectable_tree_view.html", null ]
     ] ],
     [ "QWidget", null, [
-      [ "OtpCodeWidget", "class_otp_code_widget.html", null ]
+      [ "OtpCodeWidget", "class_otp_code_widget.html", null ],
+      [ "QProgressIndicator", "class_q_progress_indicator.html", null ]
     ] ],
     [ "QWizard", null, [
       [ "FirstRunWizard", "class_first_run_wizard.html", null ]
@@ -110,6 +111,7 @@ var hierarchy =
     [ "ResolvedGpgconfCommand", "struct_resolved_gpgconf_command.html", null ],
     [ "RnpCrypto", "class_rnp_crypto.html", null ],
     [ "Totp::Settings", "struct_totp_1_1_settings.html", null ],
+    [ "SettingsConstants", "class_settings_constants.html", null ],
     [ "SettingsSerializer", "class_settings_serializer.html", null ],
     [ "ConfigDialog::SigningStores", "struct_config_dialog_1_1_signing_stores.html", null ],
     [ "SimpleTransaction", "class_simple_transaction.html", null ],

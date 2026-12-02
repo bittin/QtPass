@@ -55,7 +55,7 @@ var group__store =
         [ "CHARSETS_COUNT", "struct_password_configuration.html#a71920e2e29e1beca94502784de561a01aa2455d2938f04bb57d15204bd06c2bfc", null ]
       ] ],
       [ "PasswordConfiguration", "struct_password_configuration.html#ac5767646f5116892b972d32ae6bbf561", null ],
-      [ "Characters", "struct_password_configuration.html#a6d50fde9d48abd59aba5ec545b49bfd0", null ],
+      [ "Characters", "struct_password_configuration.html#af4ddcac7ed6fea8f3c80d65949a15b68", null ],
       [ "length", "struct_password_configuration.html#a1f0990ce1daaecb8852976eeb7df61bd", null ],
       [ "selected", "struct_password_configuration.html#a6a47dc673e03fd9a8f71f7b44ddb16d3", null ]
     ] ],
@@ -113,6 +113,7 @@ var group__store =
       [ "currentIndex", "class_store_tree.html#a2fd943329edb11eece8793a8dccff73b", null ],
       [ "directoryLoaded", "class_store_tree.html#a81c25204e753e2bfd4baf4122282246d", null ],
       [ "dirFor", "class_store_tree.html#a0af4ab5f8c00e1188af669b8aea1ab47", null ],
+      [ "expandedDirs", "class_store_tree.html#acde810181ddd80189e1a08aca1353b3f", null ],
       [ "fileFor", "class_store_tree.html#a70b4b23a457f2b396a91433aaf9b9437", null ],
       [ "fileInfo", "class_store_tree.html#a11258ee615d83fdeee5a23685c407227", null ],
       [ "fileSystem", "class_store_tree.html#ab7f72371892ef32cf421282ad7b885f6", null ],
@@ -129,6 +130,7 @@ var group__store =
       [ "shownListed", "class_store_tree.html#a108f2dc2ddfff8c0010640c253707680", null ],
       [ "store", "class_store_tree.html#a7900b8e82db6a34d4720c58ffafbf240", null ],
       [ "swapInFresh", "class_store_tree.html#a257949e8588be4692744e1a98630cc04", null ],
+      [ "unwatchGoneDirs", "class_store_tree.html#a967132374ae9a9425cc864e7c9e1b87d", null ],
       [ "view", "class_store_tree.html#aa93e44448a60d9e87d003529b5364ce1", null ],
       [ "watchDir", "class_store_tree.html#ac2e89d4ed3c49669aa33458a2d525644", null ],
       [ "m_fresh", "class_store_tree.html#ade8a9974a2c9243adc663a7a9c554cac", null ],

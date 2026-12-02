@@ -197,6 +197,12 @@
     <loc>https://qtpass.org/docs/profileinit_8h_source.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/qprogressindicator_8cpp_source.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/qprogressindicator_8h_source.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/qpushbuttonasqrcode_8cpp_source.html</loc>
   </url>
   <url>
@@ -261,6 +267,12 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/secrettextbrowser_8h_source.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/settingsconstants_8cpp_source.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/settingsconstants_8h_source.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/settingsserializer_8cpp_source.html</loc>
@@ -527,6 +539,12 @@
     <loc>https://qtpass.org/docs/profileinit_8h.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/qprogressindicator_8cpp.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/qprogressindicator_8h.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/qpushbuttonasqrcode_8cpp.html</loc>
   </url>
   <url>
@@ -591,6 +609,12 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/secrettextbrowser_8h.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/settingsconstants_8cpp.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/settingsconstants_8h.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/settingsserializer_8cpp.html</loc>
@@ -1052,6 +1076,12 @@
     <loc>https://qtpass.org/docs/class_programs_wizard_page-members.html</loc>
   </url>
   <url>
+    <loc>https://qtpass.org/docs/class_q_progress_indicator.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/class_q_progress_indicator-members.html</loc>
+  </url>
+  <url>
     <loc>https://qtpass.org/docs/class_q_push_button_as_q_r_code.html</loc>
   </url>
   <url>
@@ -1140,6 +1170,12 @@
   </url>
   <url>
     <loc>https://qtpass.org/docs/class_secret_text_browser-members.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/class_settings_constants.html</loc>
+  </url>
+  <url>
+    <loc>https://qtpass.org/docs/class_settings_constants-members.html</loc>
   </url>
   <url>
     <loc>https://qtpass.org/docs/class_settings_serializer.html</loc>
