@@ -48,7 +48,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-02 13:30:50</td>
+            <td class="headerValue">2026-12-03 03:11:04</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">99.2&nbsp;%</td>
@@ -497,14 +497,14 @@
 <span id="L424"><span class="lineNum">     424</span> <span class="tlaGNC">          82 :   m_firstShowCompleted = true;</span></span>
 <span id="L425"><span class="lineNum">     425</span>              : }</span>
 <span id="L426"><span class="lineNum">     426</span>              : </span>
-<span id="L427"><span class="lineNum">     427</span> <span class="tlaGNC">        9571 : auto MainWindow::event(QEvent *event) -&gt; bool {</span></span>
-<span id="L428"><span class="lineNum">     428</span> <span class="tlaGNC">        9571 :   if (event-&gt;type() == QEvent::ApplicationPaletteChange) {</span></span>
+<span id="L427"><span class="lineNum">     427</span> <span class="tlaGNC">        9582 : auto MainWindow::event(QEvent *event) -&gt; bool {</span></span>
+<span id="L428"><span class="lineNum">     428</span> <span class="tlaGNC">        9582 :   if (event-&gt;type() == QEvent::ApplicationPaletteChange) {</span></span>
 <span id="L429"><span class="lineNum">     429</span> <span class="tlaGNC">          11 :     m_themeSwitched = true;</span></span>
 <span id="L430"><span class="lineNum">     430</span>              :     // Breeze may re-stamp the bars before this arrives (Plasma 6 does):</span>
 <span id="L431"><span class="lineNum">     431</span>              :     // their PaletteChange then found no switch yet, so check them now too.</span>
 <span id="L432"><span class="lineNum">     432</span> <span class="tlaGNC">          11 :     QTimer::singleShot(0, this, &amp;MainWindow::dropStaleToolsAreaPalettes);</span></span>
 <span id="L433"><span class="lineNum">     433</span>              :   }</span>
-<span id="L434"><span class="lineNum">     434</span> <span class="tlaGNC">        9571 :   return QMainWindow::event(event);</span></span>
+<span id="L434"><span class="lineNum">     434</span> <span class="tlaGNC">        9582 :   return QMainWindow::event(event);</span></span>
 <span id="L435"><span class="lineNum">     435</span>              : }</span>
 <span id="L436"><span class="lineNum">     436</span>              : </span>
 <span id="L437"><span class="lineNum">     437</span> <span class="tlaGNC">         276 : void MainWindow::changeEvent(QEvent *event) {</span></span>
@@ -846,7 +846,7 @@
 <span id="L773"><span class="lineNum">     773</span>              :     // Remember what the panel is about to show, so onOtp() can tell whether the</span>
 <span id="L774"><span class="lineNum">     774</span>              :     // code it can see belongs to the entry that is currently selected.</span>
 <span id="L775"><span class="lineNum">     775</span> <span class="tlaGNC">          26 :     m_shownFile = file;</span></span>
-<span id="L776"><span class="lineNum">     776</span> <span class="tlaGNC">          52 :     QtPassSettings::getPass()-&gt;Show(file);</span></span>
+<span id="L776"><span class="lineNum">     776</span> <span class="tlaGNC">          52 :     QtPassSettings::getPass()-&gt;Show(std::move(file));</span></span>
 <span id="L777"><span class="lineNum">     777</span>              :   } else {</span>
 <span id="L778"><span class="lineNum">     778</span> <span class="tlaGNC">           1 :     m_shownFile.clear();</span></span>
 <span id="L779"><span class="lineNum">     779</span> <span class="tlaGNC">           1 :     clearPanel(false);</span></span>
@@ -947,7 +947,7 @@
 <span id="L874"><span class="lineNum">     874</span>              : </span>
 <span id="L875"><span class="lineNum">     875</span>              :   // Shown as it is, the text holds the password and every secret field: no</span>
 <span id="L876"><span class="lineNum">     876</span>              :   // links in it, or a click on a URL-shaped one handed it to the browser.</span>
-<span id="L877"><span class="lineNum">     877</span> <span class="tlaGNC">          64 :   flashText(QtPass::formatOutput(output, QString(), QString(),</span></span>
+<span id="L877"><span class="lineNum">     877</span> <span class="tlaGNC">          64 :   flashText(QtPass::formatOutput(std::move(output), QString(), QString(),</span></span>
 <span id="L878"><span class="lineNum">     878</span> <span class="tlaGNC">          32 :                                  !s.displayAsIs || s.hideContent),</span></span>
 <span id="L879"><span class="lineNum">     879</span>              :             false, true);</span>
 <span id="L880"><span class="lineNum">     880</span> <span class="tlaGNC">          32 :   setUiElementsEnabled(true);</span></span>
@@ -1773,7 +1773,7 @@
 <span id="L1700"><span class="lineNum">    1700</span>              :   // Keep the marker in step so a second request takes the fast path; safe as</span>
 <span id="L1701"><span class="lineNum">    1701</span>              :   // executeWrapperStarted() clears the panel, so a failed decrypt shows none.</span>
 <span id="L1702"><span class="lineNum">    1702</span> <span class="tlaGNC">           8 :   m_shownFile = file;</span></span>
-<span id="L1703"><span class="lineNum">    1703</span> <span class="tlaGNC">          16 :   QtPassSettings::getPass()-&gt;Show(file);</span></span>
+<span id="L1703"><span class="lineNum">    1703</span> <span class="tlaGNC">          16 :   QtPassSettings::getPass()-&gt;Show(std::move(file));</span></span>
 <span id="L1704"><span class="lineNum">    1704</span>              : }</span>
 <span id="L1705"><span class="lineNum">    1705</span>              : </span>
 <span id="L1706"><span class="lineNum">    1706</span> <span class="tlaGNC">           1 : void MainWindow::onEdit() {</span></span>
@@ -1926,8 +1926,8 @@
 <span id="L1853"><span class="lineNum">    1853</span>              :   }</span>
 <span id="L1854"><span class="lineNum">    1854</span> <span class="tlaGNC">           4 : }</span></span>
 <span id="L1855"><span class="lineNum">    1855</span>              : </span>
-<span id="L1856"><span class="lineNum">    1856</span> <span class="tlaGNC">        8762 : auto MainWindow::eventFilter(QObject *obj, QEvent *event) -&gt; bool {</span></span>
-<span id="L1857"><span class="lineNum">    1857</span> <span class="tlaGNC">        8762 :   if ((obj == ui-&gt;toolBar || obj == menuBar()) &amp;&amp;</span></span>
+<span id="L1856"><span class="lineNum">    1856</span> <span class="tlaGNC">        8765 : auto MainWindow::eventFilter(QObject *obj, QEvent *event) -&gt; bool {</span></span>
+<span id="L1857"><span class="lineNum">    1857</span> <span class="tlaGNC">        8765 :   if ((obj == ui-&gt;toolBar || obj == menuBar()) &amp;&amp;</span></span>
 <span id="L1858"><span class="lineNum">    1858</span>              :       event-&gt;type() == QEvent::PaletteChange) {</span>
 <span id="L1859"><span class="lineNum">    1859</span>              :     // Breeze gives these bars a &quot;header&quot; palette and, after a runtime</span>
 <span id="L1860"><span class="lineNum">    1860</span>              :     // light/dark switch, stamps the previous theme's colours back from a</span>
@@ -1935,7 +1935,7 @@
 <span id="L1862"><span class="lineNum">    1862</span>              :     // re-enter the style while it is still applying its palette.</span>
 <span id="L1863"><span class="lineNum">    1863</span> <span class="tlaGNC">          36 :     QTimer::singleShot(0, this, &amp;MainWindow::dropStaleToolsAreaPalettes);</span></span>
 <span id="L1864"><span class="lineNum">    1864</span>              :   }</span>
-<span id="L1865"><span class="lineNum">    1865</span> <span class="tlaGNC">        8762 :   if (obj == ui-&gt;lineEdit &amp;&amp; event-&gt;type() == QEvent::KeyPress) {</span></span>
+<span id="L1865"><span class="lineNum">    1865</span> <span class="tlaGNC">        8765 :   if (obj == ui-&gt;lineEdit &amp;&amp; event-&gt;type() == QEvent::KeyPress) {</span></span>
 <span id="L1866"><span class="lineNum">    1866</span> <span class="tlaGNC">           5 :     auto *key = dynamic_cast&lt;QKeyEvent *&gt;(event);</span></span>
 <span id="L1867"><span class="lineNum">    1867</span> <span class="tlaGNC">           5 :     if (key != nullptr &amp;&amp; key-&gt;key() == Qt::Key_Down) {</span></span>
 <span id="L1868"><span class="lineNum">    1868</span>              :       // Into whichever list is in sight: the tree, or content search results.</span>
@@ -1957,7 +1957,7 @@
 <span id="L1884"><span class="lineNum">    1884</span> <span class="tlaGNC">           3 :       return true;</span></span>
 <span id="L1885"><span class="lineNum">    1885</span>              :     }</span>
 <span id="L1886"><span class="lineNum">    1886</span>              :   }</span>
-<span id="L1887"><span class="lineNum">    1887</span> <span class="tlaGNC">        8759 :   return QObject::eventFilter(obj, event);</span></span>
+<span id="L1887"><span class="lineNum">    1887</span> <span class="tlaGNC">        8762 :   return QObject::eventFilter(obj, event);</span></span>
 <span id="L1888"><span class="lineNum">    1888</span>              : }</span>
 <span id="L1889"><span class="lineNum">    1889</span>              : </span>
 <span id="L1890"><span class="lineNum">    1890</span>              : // Only once the application palette changed (see m_themeSwitched): a bar</span>
@@ -2249,7 +2249,7 @@
 <span id="L2176"><span class="lineNum">    2176</span>              :           })) {</span>
 <span id="L2177"><span class="lineNum">    2177</span>              :     return;</span>
 <span id="L2178"><span class="lineNum">    2178</span>              :   }</span>
-<span id="L2179"><span class="lineNum">    2179</span> <span class="tlaGNC">           6 :   QtPassSettings::getPass()-&gt;Move(srcDir, destDir, false);</span></span>
+<span id="L2179"><span class="lineNum">    2179</span> <span class="tlaGNC">           4 :   QtPassSettings::getPass()-&gt;Move(std::move(srcDir), std::move(destDir), false);</span></span>
 <span id="L2180"><span class="lineNum">    2180</span>              : }</span>
 <span id="L2181"><span class="lineNum">    2181</span>              : </span>
 <span id="L2182"><span class="lineNum">    2182</span> <span class="tlaGNC">           6 : void MainWindow::editPassword(const QString &amp;file) {</span></span>
@@ -2294,7 +2294,7 @@
 <span id="L2221"><span class="lineNum">    2221</span>              :           })) {</span>
 <span id="L2222"><span class="lineNum">    2222</span>              :     return;</span>
 <span id="L2223"><span class="lineNum">    2223</span>              :   }</span>
-<span id="L2224"><span class="lineNum">    2224</span> <span class="tlaGNC">           3 :   QtPassSettings::getPass()-&gt;Move(file, newFile, false);</span></span>
+<span id="L2224"><span class="lineNum">    2224</span> <span class="tlaGNC">           2 :   QtPassSettings::getPass()-&gt;Move(std::move(file), std::move(newFile), false);</span></span>
 <span id="L2225"><span class="lineNum">    2225</span>              : }</span>
 <span id="L2226"><span class="lineNum">    2226</span>              : </span>
 <span id="L2227"><span class="lineNum">    2227</span> <span class="tlaGNC">           5 : void MainWindow::copySelectionOrPassword() {</span></span>
@@ -2340,7 +2340,7 @@
 <span id="L2267"><span class="lineNum">    2267</span> <span class="tlaGNC">           9 :     m_copyRequestFile = file;</span></span>
 <span id="L2268"><span class="lineNum">    2268</span>              :     // This Show repaints the panel as well; see onOtp().</span>
 <span id="L2269"><span class="lineNum">    2269</span> <span class="tlaGNC">           9 :     m_shownFile = file;</span></span>
-<span id="L2270"><span class="lineNum">    2270</span> <span class="tlaGNC">          18 :     QtPassSettings::getPass()-&gt;Show(file);</span></span>
+<span id="L2270"><span class="lineNum">    2270</span> <span class="tlaGNC">          18 :     QtPassSettings::getPass()-&gt;Show(std::move(file));</span></span>
 <span id="L2271"><span class="lineNum">    2271</span>              :   }</span>
 <span id="L2272"><span class="lineNum">    2272</span> <span class="tlaGNC">           9 : }</span></span>
 <span id="L2273"><span class="lineNum">    2273</span>              : </span>
