@@ -20,7 +20,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="class_config_dialog.html#a1a52ca14165a03beea9340cbce56afd0" target="_top" xlink:title="Pick the git executable in a file dialog; a cancelled dialog turns Git off and disables its checkbox,...">
+<g id="a_Node000002"><a xlink:href="class_config_dialog.html#a1a52ca14165a03beea9340cbce56afd0" target="_top" xlink:title="Pick the git executable in a file dialog; a choice enables &quot;useGit&quot;, a cancelled dialog keeps the fie...">
 <polygon fill="white" stroke="#666666" points="152.5,-189.5 0,-189.5 0,-156 152.5,-156 152.5,-189.5"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-176" font-family="Helvetica,sans-Serif" font-size="10.00">ConfigDialog::on_toolButton</text>
 <text xml:space="preserve" text-anchor="middle" x="76.25" y="-163.25" font-family="Helvetica,sans-Serif" font-size="10.00">Git_clicked</text>
@@ -77,7 +77,7 @@
 <!-- Node5 -->
 <g id="Node000005" class="node">
 <title>Node5</title>
-<g id="a_Node000005"><a xlink:href="class_config_dialog.html#ac22dcb9077296941812bdb51270fdac7" target="_top" xlink:title="Pick the pwgen executable; a choice enables &quot;use pwgen&quot;, a cancelled dialog unticks and disables it.">
+<g id="a_Node000005"><a xlink:href="class_config_dialog.html#ac22dcb9077296941812bdb51270fdac7" target="_top" xlink:title="Pick the pwgen executable; a choice enables &quot;use pwgen&quot;, a cancelled dialog keeps the field and the c...">
 <polygon fill="white" stroke="#666666" points="152.5,-33.5 0,-33.5 0,0 152.5,0 152.5,-33.5"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">ConfigDialog::on_toolButton</text>
 <text xml:space="preserve" text-anchor="middle" x="76.25" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">Pwgen_clicked</text>
