@@ -72,9 +72,9 @@ var NAVTREEINDEX =
 "class_q_progress_indicator.html",
 "class_settings_constants.html#a3ee585d593241adc734399f02267bbb0",
 "class_users_dialog.html#a486ab9a602907d6110dceaed9a7b3138",
-"gpgkeystate_8h.html",
-"struct_app_settings.html#a6c2e2a0291def634f07ab1608386676a",
-"windowstatestore_8h_source.html"
+"gpgkeystate_8cpp.html#adb7dc883e7b40a750d4ba9789eb59581",
+"struct_app_settings.html#a5dbc9ec5be7876610b987a0d221c28a8",
+"util_8h_source.html"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';
