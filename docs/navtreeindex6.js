@@ -1,5 +1,7 @@
 var NAVTREEINDEX6 =
 {
+"class_users_dialog.html#a486ab9a602907d6110dceaed9a7b3138":[1,2,10,38],
+"class_users_dialog.html#a4bc2c40314993e5e06b649bc6c037111":[1,2,10,0],
 "class_users_dialog.html#a4bc2c40314993e5e06b649bc6c037111a6168c9de78e6774129aa10cc98617014":[1,2,10,0,0],
 "class_users_dialog.html#a4bc2c40314993e5e06b649bc6c037111af80a4ad87fee7c9fdc19b7769495fdb5":[1,2,10,0,1],
 "class_users_dialog.html#a4f0e135f567507483704f68176265038":[1,2,10,32],
@@ -247,7 +249,5 @@ var NAVTREEINDEX6 =
 "gpgkeystate_8cpp.html#adb7dc883e7b40a750d4ba9789eb59581":[4,0,1,25,5],
 "gpgkeystate_8cpp.html#ae5f56f2b618bc4b7ec5b1042c4cf598f":[4,0,1,25,13],
 "gpgkeystate_8cpp.html#af2cb976a0ede0301c00c76fc88b1c885":[4,0,1,25,11],
-"gpgkeystate_8cpp_source.html":[4,0,1,25],
-"gpgkeystate_8h.html":[1,2,1],
-"gpgkeystate__p_8h.html":[1,2,2]
+"gpgkeystate_8cpp_source.html":[4,0,1,25]
 };
