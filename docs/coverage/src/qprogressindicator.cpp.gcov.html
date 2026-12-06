@@ -48,7 +48,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-06 19:33:29</td>
+            <td class="headerValue">2026-12-06 20:29:29</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -147,11 +147,11 @@
 <span id="L65"><span class="lineNum">      65</span>                 :             : </span>
 <span id="L66"><span class="lineNum">      66</span>                 :<span class="tlaGNC">           3 : auto QProgressIndicator::heightForWidth(int w) const -&gt; int { return w; }</span></span>
 <span id="L67"><span class="lineNum">      67</span>                 :             : </span>
-<span id="L68"><span class="lineNum">      68</span>                 :<span class="tlaGNC">           6 : void QProgressIndicator::timerEvent(QTimerEvent * /*event*/) {</span></span>
-<span id="L69"><span class="lineNum">      69</span>                 :<span class="tlaGNC">           6 :   m_angle = (m_angle + 30) % 360;</span></span>
+<span id="L68"><span class="lineNum">      68</span>                 :<span class="tlaGNC">           5 : void QProgressIndicator::timerEvent(QTimerEvent * /*event*/) {</span></span>
+<span id="L69"><span class="lineNum">      69</span>                 :<span class="tlaGNC">           5 :   m_angle = (m_angle + 30) % 360;</span></span>
 <span id="L70"><span class="lineNum">      70</span>                 :             : </span>
-<span id="L71"><span class="lineNum">      71</span>                 :<span class="tlaGNC">           6 :   update();</span></span>
-<span id="L72"><span class="lineNum">      72</span>                 :<span class="tlaGNC">           6 : }</span></span>
+<span id="L71"><span class="lineNum">      71</span>                 :<span class="tlaGNC">           5 :   update();</span></span>
+<span id="L72"><span class="lineNum">      72</span>                 :<span class="tlaGNC">           5 : }</span></span>
 <span id="L73"><span class="lineNum">      73</span>                 :             : </span>
 <span id="L74"><span class="lineNum">      74</span>                 :<span class="tlaGNC">          12 : void QProgressIndicator::paintEvent(QPaintEvent * /*event*/) {</span></span>
 <span id="L75"><span class="lineNum">      75</span>   [<span class="tlaGBC" title="Branch 0 was taken 9 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 3 was taken 8 times"> + </span>]:<span class="tlaGNC">          12 :   if (!m_displayedWhenStopped &amp;&amp; !isAnimated()) {</span></span>
