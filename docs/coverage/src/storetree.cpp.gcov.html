@@ -48,7 +48,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-13 11:56:32</td>
+            <td class="headerValue">2026-12-14 07:07:07</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">93.1&nbsp;%</td>
@@ -278,12 +278,12 @@
 <span id="L189"><span class="lineNum">     189</span>                 :             :   }</span>
 <span id="L190"><span class="lineNum">     190</span>                 :             : }</span>
 <span id="L191"><span class="lineNum">     191</span>                 :             : </span>
-<span id="L192"><span class="lineNum">     192</span>                 :<span class="tlaGNC">        3025 : void StoreTree::keepRoot() const {</span></span>
-<span id="L193"><span class="lineNum">     193</span>         [<span class="tlaGBC" title="Branch 0 was taken 3025 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">        3025 :   if (m_store.isEmpty() || m_view-&gt;rootIndex().isValid()) {</span></span>
+<span id="L192"><span class="lineNum">     192</span>                 :<span class="tlaGNC">        3024 : void StoreTree::keepRoot() const {</span></span>
+<span id="L193"><span class="lineNum">     193</span>         [<span class="tlaGBC" title="Branch 0 was taken 3024 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">        3024 :   if (m_store.isEmpty() || m_view-&gt;rootIndex().isValid()) {</span></span>
 <span id="L194"><span class="lineNum">     194</span>                 :<span class="tlaGNC">        1661 :     return;</span></span>
 <span id="L195"><span class="lineNum">     195</span>                 :             :   }</span>
 <span id="L196"><span class="lineNum">     196</span>                 :             :   const QModelIndex root =</span>
-<span id="L197"><span class="lineNum">     197</span>                 :<span class="tlaGNC">        2728 :       m_proxy.mapFromSource(m_fs-&gt;index(QDir::cleanPath(m_store)));</span></span>
+<span id="L197"><span class="lineNum">     197</span>                 :<span class="tlaGNC">        2726 :       m_proxy.mapFromSource(m_fs-&gt;index(QDir::cleanPath(m_store)));</span></span>
 <span id="L198"><span class="lineNum">     198</span>                 :             :   if (root.isValid()) {</span>
 <span id="L199"><span class="lineNum">     199</span>                 :<span class="tlaGNC">         301 :     m_view-&gt;setRootIndex(root);</span></span>
 <span id="L200"><span class="lineNum">     200</span>                 :             :   }</span>
@@ -523,8 +523,8 @@
 <span id="L430"><span class="lineNum">     430</span>                 :<span class="tlaGNC">          12 :   return fileFor(m_view-&gt;currentIndex(), forPass);</span></span>
 <span id="L431"><span class="lineNum">     431</span>                 :             : }</span>
 <span id="L432"><span class="lineNum">     432</span>                 :             : </span>
-<span id="L433"><span class="lineNum">     433</span>                 :<span class="tlaGNC">         114 : auto StoreTree::fileInfo(const QModelIndex &amp;index) const -&gt; QFileInfo {</span></span>
-<span id="L434"><span class="lineNum">     434</span>                 :<span class="tlaGNC">         114 :   return m_fs-&gt;fileInfo(m_proxy.mapToSource(index));</span></span>
+<span id="L433"><span class="lineNum">     433</span>                 :<span class="tlaGNC">         115 : auto StoreTree::fileInfo(const QModelIndex &amp;index) const -&gt; QFileInfo {</span></span>
+<span id="L434"><span class="lineNum">     434</span>                 :<span class="tlaGNC">         115 :   return m_fs-&gt;fileInfo(m_proxy.mapToSource(index));</span></span>
 <span id="L435"><span class="lineNum">     435</span>                 :             : }</span>
 <span id="L436"><span class="lineNum">     436</span>                 :             : </span>
 <span id="L437"><span class="lineNum">     437</span>                 :<span class="tlaGNC">         191 : auto StoreTree::indexFor(const QString &amp;path) const -&gt; QModelIndex {</span></span>
